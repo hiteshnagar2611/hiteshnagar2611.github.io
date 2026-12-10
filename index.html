@@ -474,6 +474,75 @@
     font-size: 0.75rem;
   }
 
+  /* ── NEWS ────────────────────────────────────────── */
+  .news-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .news-item {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 0.5px solid var(--border);
+    position: relative;
+  }
+
+  .news-item:first-child { padding-top: 0; }
+  .news-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+  .news-date {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-top: 0.15rem;
+    white-space: nowrap;
+  }
+
+  .news-title {
+    font-family: var(--serif);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.4;
+    margin-bottom: 0.25rem;
+  }
+
+  .news-desc {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    line-height: 1.7;
+  }
+
+  .news-tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-pale);
+    border: 0.5px solid var(--accent-light);
+    border-radius: 999px;
+    padding: 0.15rem 0.6rem;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+  }
+
+  .news-tag-new {
+    color: var(--cream);
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  @media (max-width: 560px) {
+    .news-item { grid-template-columns: 1fr; gap: 0.35rem; }
+    .news-date { padding-top: 0; }
+  }
+
   /* ── TRAVEL ──────────────────────────────────────── */
   .travel-intro {
     font-size: 1rem;
@@ -872,6 +941,7 @@
   <a class="nav-logo" href="#hero">Hitesh Nagar</a>
   <ul class="nav-links">
     <li><a href="#research">About</a></li>
+    <li><a href="#news">News</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#locations">Travel</a></li>
@@ -882,11 +952,10 @@
 
 <!-- HERO -->
 <section id="hero" style="border-top: none;">
-  <div class="hero-label fade-up">AI · Bioinformatics · Deep Learning</div>
+  <div class="hero-label fade-up">AI · Deep Learning · Biology</div>
   <h1 class="fade-up delay-1">Hitesh Nagar<br/><em>Researcher</em></h1>
   <p class="hero-desc fade-up delay-2">
-    Working on protein structure prediction, foundation models, and 
-    machine learning for computational biology.
+    Working on foundation models for biology(Protein Sequence & Structure).
   </p>
   <div class="hero-links fade-up delay-3">
     <a class="btn btn-primary" href="https://www.linkedin.com/in/hiteshnagar" target="_blank" rel="noopener">
@@ -915,23 +984,21 @@
     <h2>Who I am</h2>
     <p class="about-body">
       I work on deep learning for computational biology — protein structure prediction, 
-      foundation models, and representation learning. My experience spans CSIR-IGIB, 
-      IIT Hyderabad, IIT Patna, and IIT Goa.
+      foundation models, and representation learning.
     </p>
     <p class="about-body">
-      I build tools that make research faster. When not training models, 
-      I contribute to open-source bioinformatics software.
+      When not training models, I contribute to open-source bioinformatics software.
     </p>
   </div>
 
   <div class="about-grid reveal" style="animation-delay:0.1s">
     <div class="about-card">
       <div class="about-card-label">Research</div>
-      <div class="about-card-value">AI + Bioinformatics</div>
+      <div class="about-card-value">AI4Science</div>
     </div>
     <div class="about-card">
       <div class="about-card-label">Status</div>
-      <div class="about-card-value">Research Associate, CSIR-IGIB</div>
+      <div class="about-card-value">Project Associate , CSIR-IGIB</div>
     </div>
     <div class="about-card">
       <div class="about-card-label">Contact</div>
@@ -947,21 +1014,38 @@
     <p class="section-label" style="margin-top:2rem">Research Skills</p>
     <div class="skills-grid">
       <span class="skill-tag">Deep Learning</span>
-      <span class="skill-tag">Protein Structure Prediction</span>
-      <span class="skill-tag">Computational Biology</span>
       <span class="skill-tag">PyTorch</span>
       <span class="skill-tag">TensorFlow</span>
       <span class="skill-tag">Python</span>
       <span class="skill-tag">Bioinformatics</span>
-      <span class="skill-tag">Genomics</span>
       <span class="skill-tag">Graph Neural Networks</span>
       <span class="skill-tag">Generative Models</span>
       <span class="skill-tag">AlphaFold</span>
-      <span class="skill-tag">MD Simulation</span>
       <span class="skill-tag">Scikit-learn</span>
       <span class="skill-tag">NumPy / Pandas</span>
       <span class="skill-tag">Linux</span>
       <span class="skill-tag">Git / GitHub</span>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section id="news">
+  <div class="reveal">
+    <p class="section-label">News</p>
+    <h2>Latest updates</h2>
+    <div class="news-list">
+
+      <div class="news-item">
+        <div class="news-date">Jan 2026</div>
+        <div>
+          <div class="news-title">Joined CSIR-IGIB as a Research Associate<span class="news-tag news-tag-new">New</span></div>
+          <p class="news-desc">
+            Started working on protein foundational models, generative models, and graph convolutional networks at the Institute of Genomics and Integrative Biology, New Delhi.
+          </p>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -979,7 +1063,6 @@
           <div class="timeline-title">B.E. in Information Technology</div>
           <div class="timeline-org">MBM University, Jodhpur, Rajasthan</div>
           <div class="timeline-body">
-            <p>GPA: 7.25 / 10</p>
             <p style="margin-top:0.5rem;font-size:0.85rem;color:var(--ink-faint);">Relevant courses: Data Structures &amp; Algorithms · DBMS · AI &amp; ML · Computer Networks · Software Engineering · OOP</p>
             <div class="achievements" style="margin-top:1rem">
               <span class="achievement-chip">2nd @ Smart India Hackathon '23</span>
@@ -1005,7 +1088,7 @@
         <img class="timeline-logo" src="logos/csir.png" alt="CSIR-IGIB" />
         <div>
           <div class="timeline-date">Jan 2026 – Present</div>
-          <div class="timeline-title">Research Associate</div>
+          <div class="timeline-title">Project Associate</div>
           <div class="timeline-org">CSIR-IGIB · New Delhi</div>
           <div class="timeline-body">
             <ul>
@@ -1025,7 +1108,7 @@
           <div class="timeline-body">
             <ul>
               <li>Managed and secured computer networks by configuring firewalls and switches, applying cybersecurity best practices.</li>
-              <li>Resolved 50+ tickets per month, ensuring system integrity and uptime.</li>
+              <li>Resolved issues, ensuring system integrity and uptime.</li>
             </ul>
           </div>
         </div>
@@ -1039,7 +1122,7 @@
           <div class="timeline-org">IIT Hyderabad</div>
           <div class="timeline-body">
             <ul>
-              <li>Built and optimized a dataset of 15K+ code samples for API misuse prediction, improving model training efficiency.</li>
+              <li>Make a dataset of 15K+ code samples for API misuse prediction, improving model training efficiency.</li>
             </ul>
           </div>
         </div>
@@ -1054,7 +1137,7 @@
           <div class="timeline-body">
             <ul>
               <li>Reduced recognition errors by 26% and improved text accuracy by 18% in supermarket product identification.</li>
-              <li>Implemented skeletonization, binary conversion, and fine-tuned ABINET on a self-made dataset of 250K+ images across 500+ brand classes.</li>
+              <li>Implemented skeletonization, binary conversion, and fine-tuned ABINET on our self-made dataset of 250K+ images across 500+ brand classes.</li>
             </ul>
           </div>
         </div>
@@ -1068,7 +1151,7 @@
           <div class="timeline-org">IIT Goa</div>
           <div class="timeline-body">
             <ul>
-              <li>Developed and optimized C++ code for a CFD Solver using Kokkos for performance portability across NVIDIA, AMD, and Intel GPUs.</li>
+              <li>Write and optimized C++ code for a CFD Solver using Kokkos for performance portability across NVIDIA, AMD, and Intel GPUs.</li>
               <li>Converted CUDA/OpenACC code to Kokkos with OpenMP support.</li>
             </ul>
           </div>
@@ -1083,7 +1166,7 @@
           <div class="timeline-org">IIT Jodhpur</div>
           <div class="timeline-body">
             <ul>
-              <li>Deployed a desktop application for text annotation in 10+ Indian regional languages; improved annotation accuracy by 40%.</li>
+              <li>Made a desktop application for text annotation in 10+ Indian regional languages.</li>
             </ul>
           </div>
         </div>
@@ -1097,7 +1180,7 @@
           <div class="timeline-org">ONGC</div>
           <div class="timeline-body">
             <ul>
-              <li>Led development of ML models for facies identification from well logs, boosting accuracy by 30% and efficiency by 40%.</li>
+              <li>ML models for facies identification from well logs, boosting accuracy by 30% and efficiency by 40%.</li>
             </ul>
           </div>
         </div>
@@ -1274,6 +1357,7 @@
     { id: 'bundi',     emoji: '🕌', name: 'Bundi',            sub: 'Stepwells & palaces' },
     { id: 'chittorgarh', emoji: '⚔️', name: 'Chittorgarh',   sub: 'Fort of valor' },
     { id: 'hyderabad', emoji: '🌿', name: 'Hyderabad',        sub: 'Biryani & history' },
+    { id: 'dharmshala', emoji: '⛰️', name: 'Dharmshala',       sub: 'Hills of Himachal' },
     { id: 'next',      emoji: '✈️', name: 'Next destination?', sub: 'Always exploring…' },
   ];
 
@@ -1285,6 +1369,7 @@
     bundi: ['IMG_20251225_104806.jpg', 'IMG_20251225_110324.jpg', 'IMG_20251225_115653.jpg', 'IMG_20251227_151619.jpg', 'IMG_20251227_152807.jpg', 'IMG_20251227_152909.jpg', 'IMG_20251227_154008.jpg', 'IMG_20251227_154419.jpg', 'IMG_20251227_154733.jpg', 'IMG_20251227_154848.jpg', 'IMG_20251227_155333.jpg', 'IMG_20251227_155606.jpg', 'IMG_20251227_155826.jpg', 'IMG_20251227_165802.jpg', 'IMG_20251227_170954.jpg', 'IMG_20251227_180647.jpg', 'IMG_20251227_181157_283.webp'],
     chittorgarh: [],
     hyderabad: ['hyderabad-1.jpg'],
+    dharmshala: [],
     next: []
   };
 
