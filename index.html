@@ -3,1072 +3,1056 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Hitesh Nagar — PhD Student</title>
+<title>Hitesh Nagar — AI &amp; Computational Biology</title>
+<meta name="description" content="Hitesh Nagar is a Project Associate at CSIR-IGIB working on protein foundation models, protein structure prediction, and variant effect prediction with deep learning. Open to PhD positions for the 2027 intake." />
+<meta name="author" content="Hitesh Nagar" />
+<meta name="theme-color" content="#FAF8F4" />
+<link rel="canonical" href="https://hiteshnagar2611.github.io/" />
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Hitesh Nagar — AI &amp; Computational Biology" />
+<meta property="og:description" content="Project Associate at CSIR-IGIB. Deep learning for protein foundation models, structure prediction and variant effect prediction." />
+<meta property="og:url" content="https://hiteshnagar2611.github.io/" />
+<meta property="og:image" content="https://hiteshnagar2611.github.io/photos/headshot.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Hitesh Nagar — AI &amp; Computational Biology" />
+<meta name="twitter:description" content="Project Associate at CSIR-IGIB. Deep learning for protein foundation models, structure prediction and variant effect prediction." />
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231A1816'/><text x='50' y='69' font-size='52' text-anchor='middle' fill='%23F5F0E8' font-family='Georgia,serif'>HN</text></svg>" />
+
+<!-- Fonts: exactly two families -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+<!-- Structured data: helps people find the right "Hitesh Nagar" -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hitesh Nagar",
+  "jobTitle": "Project Associate",
+  "affiliation": { "@type": "Organization", "name": "CSIR-Institute of Genomics and Integrative Biology (CSIR-IGIB)" },
+  "email": "mailto:Hiteshnagar.work@gmail.com",
+  "url": "https://hiteshnagar2611.github.io/",
+  "image": "https://hiteshnagar2611.github.io/photos/headshot.png",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "MBM University, Jodhpur" },
+  "knowsAbout": ["Protein structure prediction", "Protein foundation models", "Variant effect prediction", "Deep learning", "Bioinformatics"],
+  "sameAs": [
+    "https://www.linkedin.com/in/hiteshnagar",
+    "https://github.com/hiteshnagar2611"
+  ]
+}
+</script>
+
 <style>
+  /* ═══ TOKENS ═══════════════════════════════════════ */
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --cream: #F5F0E8;
-    --cream-dark: #EDE6D6;
+    --bg: #FAF8F4;
+    --surface: #F2EDE4;
+    --surface-2: #EAE3D6;
     --ink: #1A1816;
-    --ink-light: #3D3830;
-    --ink-muted: #6B6358;
-    --ink-faint: #9E9488;
-    --accent: #C17D3C;
-    --accent-light: #E8C89A;
-    --accent-pale: #F5E8D3;
-    --border: rgba(26,24,22,0.10);
-    --border-strong: rgba(26,24,22,0.18);
-    --sans: 'DM Sans', system-ui, sans-serif;
+    --ink-2: #45403A;
+    --muted: #625C52;
+    --faint: #8F887C;
+    --accent: #A9622A;
+    --accent-2: #C17D3C;
+    --accent-pale: #F6E9DA;
+    --green: #3D7A4E;
+    --border: rgba(26,24,22,0.12);
+    --border-soft: rgba(26,24,22,0.07);
+    --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
     --serif: 'Lora', Georgia, serif;
-    --nav-h: 60px;
+    --nav-h: 62px;
+    --maxw: 860px;
+    --radius: 14px;
+    --shadow: 0 10px 30px rgba(26,24,22,0.08);
   }
 
-  html { scroll-behavior: smooth; font-size: 16px; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
 
   body {
-    background: var(--cream);
+    background: var(--bg);
     color: var(--ink);
     font-family: var(--sans);
+    font-size: 16.5px;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
 
-  /* ── NAV ─────────────────────────────────────────── */
-  nav {
+  ::selection { background: var(--accent-pale); }
+
+  a { color: var(--accent); }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .skip-link {
+    position: absolute; left: 1rem; top: -60px; z-index: 200;
+    background: var(--ink); color: var(--bg);
+    padding: 0.6rem 1.1rem; border-radius: 0 0 8px 8px;
+    font-size: 0.85rem; text-decoration: none;
+    transition: top 0.2s;
+  }
+  .skip-link:focus { top: 0; }
+
+  /* ═══ SCROLL PROGRESS ══════════════════════════════ */
+  #progress {
+    position: fixed; top: 0; left: 0; height: 2px; width: 0;
+    background: var(--accent); z-index: 150;
+    transition: width 0.1s linear;
+  }
+
+  /* ═══ NAV ══════════════════════════════════════════ */
+  header {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     height: var(--nav-h);
-    background: rgba(245,240,232,0.88);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-bottom: 0.5px solid var(--border);
+    background: rgba(250,248,244,0.9);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  .nav-inner {
+    max-width: 1080px; height: 100%;
+    margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2rem);
     display: flex; align-items: center; justify-content: space-between;
-    padding: 0 clamp(1.5rem, 5vw, 4rem);
   }
 
-  .nav-logo {
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    font-weight: 500;
-    color: var(--ink);
-    text-decoration: none;
-    letter-spacing: 0.01em;
+  .logo {
+    font-family: var(--serif); font-size: 1.12rem; font-weight: 600;
+    color: var(--ink); text-decoration: none; letter-spacing: -0.01em;
+    display: flex; align-items: center; gap: 0.55rem;
+  }
+  .logo .mark {
+    width: 30px; height: 30px; border-radius: 8px;
+    background: var(--ink); color: var(--bg);
+    display: grid; place-items: center;
+    font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em;
   }
 
-  .nav-links {
-    display: flex; align-items: center; gap: 0.25rem;
-    list-style: none;
-  }
+  .nav-links { display: flex; align-items: center; gap: 0.15rem; list-style: none; }
 
   .nav-links a {
-    font-size: 0.82rem;
-    font-weight: 400;
-    color: var(--ink-muted);
-    text-decoration: none;
-    padding: 0.3rem 0.75rem;
-    border-radius: 999px;
-    transition: color 0.2s, background 0.2s;
-    letter-spacing: 0.02em;
+    font-size: 0.85rem; color: var(--muted); text-decoration: none;
+    padding: 0.42rem 0.78rem; border-radius: 999px;
+    letter-spacing: 0.01em; transition: color 0.18s, background 0.18s;
+    position: relative;
   }
+  .nav-links a:hover { color: var(--ink); background: var(--surface); }
+  .nav-links a.active { color: var(--accent); background: var(--accent-pale); }
 
-  .nav-links a:hover {
-    color: var(--ink);
-    background: var(--cream-dark);
+  .nav-cv {
+    margin-left: 0.5rem;
+    font-size: 0.83rem !important; font-weight: 500;
+    background: var(--ink) !important; color: var(--bg) !important;
+    padding: 0.45rem 1rem !important;
   }
+  .nav-cv:hover { background: var(--ink-2) !important; }
 
-  /* ── LAYOUT ──────────────────────────────────────── */
+  .hamburger {
+    display: none; width: 40px; height: 40px;
+    background: transparent; border: 1px solid var(--border);
+    border-radius: 10px; cursor: pointer;
+    align-items: center; justify-content: center; flex-direction: column; gap: 4px;
+  }
+  .hamburger span {
+    display: block; width: 17px; height: 1.6px; background: var(--ink);
+    border-radius: 2px; transition: transform 0.25s, opacity 0.2s;
+  }
+  .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(5.6px) rotate(45deg); }
+  .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-5.6px) rotate(-45deg); }
+
+  /* ═══ LAYOUT ═══════════════════════════════════════ */
   main { padding-top: var(--nav-h); }
 
   section {
-    max-width: 780px;
+    max-width: var(--maxw);
     margin: 0 auto;
-    padding: 5rem clamp(1.5rem, 5vw, 2rem);
+    padding: clamp(3.5rem, 7vw, 5.5rem) clamp(1.2rem, 5vw, 2rem);
+  }
+  section + section { border-top: 1px solid var(--border-soft); }
+
+  .eyebrow {
+    font-size: 0.73rem; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--accent);
+    display: flex; align-items: center; gap: 0.55rem;
+    margin-bottom: 0.85rem;
+  }
+  .eyebrow::before {
+    content: ''; width: 22px; height: 1.5px; background: var(--accent); display: inline-block;
   }
 
-  section + section {
-    border-top: 0.5px solid var(--border);
+  h2 {
+    font-family: var(--serif); font-size: clamp(1.7rem, 3.6vw, 2.25rem);
+    font-weight: 500; color: var(--ink); letter-spacing: -0.015em;
+    line-height: 1.25; margin-bottom: 0.75rem;
   }
 
-  /* ── HERO ────────────────────────────────────────── */
+  .section-lead {
+    font-size: 1.02rem; color: var(--muted); max-width: 660px;
+    line-height: 1.8; margin-bottom: 2.4rem;
+  }
+
+  .sub-label {
+    font-family: var(--serif); font-size: 1.15rem; font-weight: 600;
+    color: var(--ink); margin: 2.75rem 0 1.4rem;
+    display: flex; align-items: center; gap: 0.7rem;
+  }
+  .sub-label::after { content: ''; flex: 1; height: 1px; background: var(--border-soft); }
+  .sub-label:first-of-type { margin-top: 0; }
+
+  /* ═══ HERO ═════════════════════════════════════════ */
   #hero {
+    max-width: 1080px;
     min-height: calc(100vh - var(--nav-h));
-    display: flex; flex-direction: column; justify-content: center;
-    padding-top: 3rem; padding-bottom: 3rem;
-    max-width: 780px;
-    margin: 0 auto;
-    padding-left: clamp(1.5rem, 5vw, 2rem);
-    padding-right: clamp(1.5rem, 5vw, 2rem);
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+    border-top: none;
+    padding-top: clamp(2.5rem, 6vw, 4rem);
+    padding-bottom: clamp(2.5rem, 6vw, 4rem);
   }
 
-  .hero-label {
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1.25rem;
-    display: flex; align-items: center; gap: 0.5rem;
+  .status {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-size: 0.8rem; font-weight: 500; color: var(--green);
+    background: rgba(61,122,78,0.09);
+    border: 1px solid rgba(61,122,78,0.25);
+    border-radius: 999px; padding: 0.35rem 0.9rem;
+    margin-bottom: 1.5rem;
   }
-
-  .hero-label::before {
-    content: '';
-    display: inline-block;
-    width: 20px; height: 1px;
-    background: var(--accent);
+  .status .dot {
+    width: 7px; height: 7px; border-radius: 50%; background: var(--green);
+    animation: pulse 2.2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(61,122,78,0.45); }
+    50%      { box-shadow: 0 0 0 5px rgba(61,122,78,0); }
   }
 
   h1 {
     font-family: var(--serif);
-    font-size: clamp(2.6rem, 6vw, 4.2rem);
-    font-weight: 500;
-    line-height: 1.12;
-    color: var(--ink);
-    letter-spacing: -0.02em;
-    margin-bottom: 1.5rem;
+    font-size: clamp(2.7rem, 6.5vw, 4.4rem);
+    font-weight: 500; line-height: 1.08;
+    letter-spacing: -0.025em; color: var(--ink);
+    margin-bottom: 1.15rem;
+  }
+  h1 em { font-style: italic; color: var(--accent); }
+
+  .hero-role {
+    font-size: 0.95rem; font-weight: 500; letter-spacing: 0.06em;
+    text-transform: uppercase; color: var(--faint);
+    margin-bottom: 1.4rem;
   }
 
-  h1 em {
-    font-style: italic;
-    color: var(--ink-muted);
+  .hero-lead {
+    font-size: clamp(1.02rem, 2vw, 1.12rem); color: var(--muted);
+    max-width: 560px; line-height: 1.8; margin-bottom: 2rem;
   }
+  .hero-lead strong { color: var(--ink); font-weight: 500; }
 
-  .hero-desc {
-    font-size: 1.05rem;
-    color: var(--ink-muted);
-    max-width: 520px;
-    line-height: 1.75;
-    margin-bottom: 2.5rem;
-  }
-
-  .hero-links {
-    display: flex; flex-wrap: wrap; gap: 0.75rem;
-  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 2.6rem; }
 
   .btn {
-    display: inline-flex; align-items: center; gap: 0.45rem;
-    font-family: var(--sans);
-    font-size: 0.82rem;
-    font-weight: 500;
-    text-decoration: none;
-    padding: 0.55rem 1.2rem;
-    border-radius: 999px;
-    border: 0.5px solid var(--border-strong);
-    color: var(--ink-light);
-    background: transparent;
-    transition: background 0.18s, border-color 0.18s, color 0.18s;
-    letter-spacing: 0.02em;
-    cursor: pointer;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--sans); font-size: 0.87rem; font-weight: 500;
+    text-decoration: none; padding: 0.68rem 1.35rem;
+    border-radius: 999px; border: 1px solid var(--border);
+    color: var(--ink-2); background: transparent;
+    transition: background 0.18s, border-color 0.18s, color 0.18s, transform 0.15s;
+    letter-spacing: 0.01em; cursor: pointer;
   }
+  .btn:hover { background: var(--surface); border-color: var(--ink); color: var(--ink); transform: translateY(-1px); }
+  .btn-primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .btn-primary:hover { background: var(--ink-2); border-color: var(--ink-2); color: var(--bg); }
+  .btn svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
 
-  .btn:hover {
-    background: var(--ink);
-    color: var(--cream);
-    border-color: var(--ink);
+  /* headshot */
+  .photo-frame {
+    position: relative; aspect-ratio: 4/5; width: 100%;
+    border-radius: 20px; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    display: grid; place-items: center;
   }
-
-  .btn-primary {
-    background: var(--ink);
-    color: var(--cream);
-    border-color: var(--ink);
+  .photo-frame img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; z-index: 1; }
+  .photo-frame .photo-fallback {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 0.7rem; text-align: center; padding: 1.5rem;
+    background: linear-gradient(160deg, var(--surface), var(--surface-2));
   }
-
-  .btn-primary:hover {
-    background: var(--ink-light);
-    border-color: var(--ink-light);
-    color: var(--cream);
+  .photo-frame .initials {
+    font-family: var(--serif); font-size: 3rem; font-weight: 600;
+    color: var(--accent); opacity: 0.85;
   }
+  .photo-fallback p { font-size: 0.78rem; color: var(--faint); line-height: 1.5; max-width: 220px; }
+  .photo-frame.has-photo .photo-fallback { display: none; }
 
-  .btn svg, .btn-icon {
-    width: 14px; height: 14px;
-    stroke: currentColor;
-    fill: none;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    flex-shrink: 0;
+  .photo-tag {
+    position: absolute; z-index: 2; bottom: 12px; left: 12px; right: 12px;
+    background: rgba(250,248,244,0.92); backdrop-filter: blur(6px);
+    border: 1px solid var(--border); border-radius: 10px;
+    padding: 0.55rem 0.8rem; font-size: 0.76rem; color: var(--ink-2);
+    display: flex; align-items: center; gap: 0.5rem;
   }
+  .photo-tag b { font-weight: 600; }
+  .photo-tag .flag { color: var(--accent); }
 
-  /* ── SECTION HEADER ──────────────────────────────── */
-  .section-label {
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 0.6rem;
-  }
+  /* ═══ ABOUT ════════════════════════════════════════ */
+  .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
 
-  h2 {
-    font-family: var(--serif);
-    font-size: clamp(1.6rem, 3.5vw, 2.1rem);
-    font-weight: 500;
-    color: var(--ink);
-    letter-spacing: -0.015em;
-    line-height: 1.25;
-    margin-bottom: 2.5rem;
-  }
+  .prose p { color: var(--muted); line-height: 1.85; margin-bottom: 1.1rem; font-size: 1rem; }
+  .prose p strong { color: var(--ink); font-weight: 500; }
 
-  /* ── ABOUT ───────────────────────────────────────── */
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    margin-bottom: 2rem;
-  }
+  .facts { background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius); padding: 1.35rem 1.5rem; }
+  .facts dl { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem 1.1rem; }
+  .facts dt { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--faint); padding-top: 2px; }
+  .facts dd { font-size: 0.9rem; color: var(--ink-2); line-height: 1.55; }
+  .facts dd a { color: var(--accent); text-decoration: none; }
+  .facts dd a:hover { text-decoration: underline; }
 
-  @media (max-width: 580px) { .about-grid { grid-template-columns: 1fr; } }
+  /* ═══ RESEARCH ═════════════════════════════════════ */
 
-  .about-card {
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-    border-radius: 12px;
-    padding: 1.25rem 1.5rem;
-  }
-
-  .about-card-label {
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--ink-faint);
-    margin-bottom: 0.4rem;
-  }
-
-  .about-card-value {
-    font-size: 0.95rem;
-    color: var(--ink-light);
-    line-height: 1.5;
-  }
-
-  .about-body {
-    font-size: 1rem;
-    color: var(--ink-muted);
-    line-height: 1.85;
-    max-width: 640px;
-    margin-bottom: 1.5rem;
-  }
-
-  .skills-grid {
-    display: flex; flex-wrap: wrap; gap: 0.5rem;
-    margin-top: 1.5rem;
-  }
-
-  .skill-tag {
-    font-size: 0.78rem;
-    font-weight: 400;
-    color: var(--ink-light);
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-    border-radius: 999px;
-    padding: 0.3rem 0.85rem;
-    letter-spacing: 0.01em;
-  }
-
-  /* ── TIMELINE (Experience & Education) ───────────── */
-  .timeline {
-    position: relative;
-    padding-left: 1.5rem;
-  }
-
-  .timeline::before {
-    content: '';
-    position: absolute;
-    left: 0; top: 8px; bottom: 8px;
-    width: 0.5px;
-    background: var(--border-strong);
-  }
-
-  .timeline-item {
-    position: relative;
-    padding-bottom: 2.5rem;
-    padding-left: 1.5rem;
-    display: grid;
-    grid-template-columns: 40px 1fr;
-    gap: 1rem;
-  }
-
-  .timeline-logo {
-    width: 40px;
-    height: 40px;
-    border-radius: 8px;
-    object-fit: contain;
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-    padding: 4px;
-    margin-top: 2px;
-  }
-
-  .timeline-item:last-child { padding-bottom: 0; }
-
-  .timeline-item::before {
-    content: '';
-    position: absolute;
-    left: 1.5rem;
-    top: 8px;
-    width: 7px; height: 7px;
-    border-radius: 50%;
-    background: var(--accent);
-    border: 2px solid var(--cream);
-    box-shadow: 0 0 0 0.5px var(--accent);
-  }
-
-  .timeline-date {
-    font-size: 0.75rem;
-    font-weight: 500;
-    color: var(--accent);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    margin-bottom: 0.3rem;
-  }
-
-  .timeline-title {
-    font-family: var(--serif);
-    font-size: 1.05rem;
-    font-weight: 500;
-    color: var(--ink);
-    line-height: 1.3;
-    margin-bottom: 0.2rem;
-  }
-
-  .timeline-org {
-    font-size: 0.85rem;
-    color: var(--ink-muted);
-    margin-bottom: 0.75rem;
-  }
-
-  .timeline-body {
-    font-size: 0.9rem;
-    color: var(--ink-muted);
-    line-height: 1.75;
-  }
-
-  .timeline-body ul {
-    padding-left: 1.1rem;
-    margin-top: 0.3rem;
-  }
-
-  .timeline-body li {
-    margin-bottom: 0.3rem;
-    color: var(--ink-muted);
-  }
-
-  .badge {
-    display: inline-block;
-    font-size: 0.7rem;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-pale);
-    border: 0.5px solid var(--accent-light);
-    border-radius: 999px;
-    padding: 0.2rem 0.7rem;
-    margin-left: 0.5rem;
-    vertical-align: middle;
-  }
-
-  /* ── PROJECTS ────────────────────────────────────── */
-  .projects-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.25rem;
-  }
-
-  @media (max-width: 560px) { .projects-grid { grid-template-columns: 1fr; } }
+  .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
 
   .project-card {
-    background: var(--cream);
-    border: 0.5px solid var(--border-strong);
-    border-radius: 14px;
-    padding: 1.5rem;
-    display: flex; flex-direction: column;
-    gap: 0.75rem;
-    transition: border-color 0.2s, background 0.2s;
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.5rem;
+    display: flex; flex-direction: column; gap: 0.65rem;
+    transition: border-color 0.2s, background 0.2s, transform 0.2s;
     text-decoration: none;
   }
-
-  .project-card:hover {
-    border-color: var(--accent);
-    background: var(--accent-pale);
+  .project-card:hover { border-color: var(--accent-2); background: var(--accent-pale); transform: translateY(-3px); }
+  .project-card .kicker { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+  .project-card h3 { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); line-height: 1.35; }
+  .project-card p { font-size: 0.89rem; color: var(--muted); line-height: 1.7; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .tag {
+    font-size: 0.71rem; color: var(--ink-2); background: var(--surface);
+    border: 1px solid var(--border-soft); border-radius: 999px; padding: 0.18rem 0.62rem;
   }
-
-  .project-icon {
-    width: 38px; height: 38px;
-    border-radius: 10px;
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.1rem;
-  }
-
-  .project-title {
-    font-family: var(--serif);
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--ink);
-    line-height: 1.3;
-  }
-
-  .project-sub {
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: var(--accent);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-  }
-
-  .project-desc {
-    font-size: 0.88rem;
-    color: var(--ink-muted);
-    line-height: 1.65;
-    flex: 1;
-  }
-
-  .project-tags {
-    display: flex; flex-wrap: wrap; gap: 0.35rem;
-    margin-top: 0.25rem;
-  }
-
-  .project-tag {
-    font-size: 0.72rem;
-    color: var(--ink-faint);
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-    border-radius: 999px;
-    padding: 0.18rem 0.6rem;
-  }
-
   .project-link {
-    font-size: 0.8rem;
-    color: var(--ink-muted);
-    text-decoration: none;
-    display: inline-flex; align-items: center; gap: 0.3rem;
-    margin-top: auto;
-    padding-top: 0.5rem;
-    transition: color 0.15s;
+    font-size: 0.8rem; color: var(--accent); display: inline-flex;
+    align-items: center; gap: 0.3rem; text-decoration: none; font-weight: 500;
+    padding-top: 0.3rem;
   }
+  .project-link:hover { text-decoration: underline; }
 
-  .project-link:hover { color: var(--accent); }
-
-  /* ── ACHIEVEMENTS ────────────────────────────────── */
-  .achievements {
-    display: flex; flex-wrap: wrap; gap: 0.6rem;
-    margin-top: 0.75rem;
-  }
-
-  .achievement-chip {
-    font-size: 0.78rem;
-    color: var(--ink-light);
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border-strong);
-    border-radius: 8px;
-    padding: 0.35rem 0.85rem;
-    display: flex; align-items: center; gap: 0.4rem;
-  }
-
-  .achievement-chip::before {
-    content: '🏆';
-    font-size: 0.75rem;
-  }
-
-  /* ── NEWS ────────────────────────────────────────── */
-  .news-list {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .news-item {
+  /* ── FEATURED PROJECT CARD (with image) ───────────── */
+  .project-card--wide {
+    grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: 130px 1fr;
-    gap: 1rem;
-    padding: 1.1rem 0;
-    border-bottom: 0.5px solid var(--border);
-    position: relative;
+    grid-template-columns: minmax(210px, 310px) 1fr;
+    gap: 1.35rem;
+    align-items: center;
+  }
+  .project-card--wide > div { display: flex; flex-direction: column; gap: 0.65rem; }
+
+  .project-shot {
+    position: relative; display: block; line-height: 0;
+    border-radius: 10px; overflow: hidden;
+    border: 1px solid var(--border-soft); background: #0B1220;
+  }
+  .project-shot img { width: 100%; height: auto; display: block; transition: transform 0.3s ease; }
+  .project-card--wide:hover .project-shot img { transform: scale(1.04); }
+
+  .shot-hover {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(26,24,22,0.55); backdrop-filter: blur(3px);
+    opacity: 0; transition: opacity 0.2s;
+  }
+  .project-shot:hover .shot-hover, .project-shot:focus-visible .shot-hover { opacity: 1; }
+  .shot-hover span {
+    background: var(--accent); color: #fff; border-radius: 999px;
+    padding: 0.5rem 1.15rem; font-size: 0.85rem; font-weight: 600; line-height: 1.4;
+  }
+  .project-links-row { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+
+  /* project card thumbnails */
+  .project-thumb {
+    position: relative; width: 100%; aspect-ratio: 16/9;
+    border-radius: 10px; overflow: hidden;
+    background: linear-gradient(140deg, var(--surface), var(--surface-2));
+    border: 1px solid var(--border-soft);
+    display: grid; place-items: center;
+    margin-bottom: 0.35rem;
+  }
+  .project-thumb img {
+    position: relative; z-index: 1;
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform 0.3s ease;
+  }
+  .project-card:hover .project-thumb img { transform: scale(1.04); }
+  .project-thumb .thumb-fallback { text-align: center; line-height: 1.2; }
+  .project-thumb .thumb-fallback .emoji { font-size: 2.4rem; display: block; opacity: 0.75; }
+  .project-thumb.has-img .thumb-fallback { display: none; }
+
+  @media (max-width: 620px) {
+    .project-card--wide { grid-template-columns: 1fr; gap: 1rem; }
   }
 
+  .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .skill {
+    font-size: 0.79rem; color: var(--ink-2); background: var(--surface);
+    border: 1px solid var(--border-soft); border-radius: 999px;
+    padding: 0.34rem 0.9rem;
+  }
+
+  /* ═══ PUBLICATIONS ═════════════════════════════════ */
+  .pub {
+    background: var(--bg); border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 1.5rem 1.6rem;
+    display: flex; flex-direction: column; gap: 0.55rem;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .pub:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+  .pub-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .badge {
+    font-size: 0.68rem; font-weight: 600; letter-spacing: 0.07em;
+    text-transform: uppercase; border-radius: 999px; padding: 0.2rem 0.7rem;
+  }
+  .badge-accept { color: var(--green); background: rgba(61,122,78,0.1); border: 1px solid rgba(61,122,78,0.3); }
+  .badge-poster { color: var(--accent); background: var(--accent-pale); border: 1px solid var(--accent-2); }
+  .badge-track { color: var(--muted); background: var(--surface); border: 1px solid var(--border); }
+  .pub h3 { font-family: var(--serif); font-size: 1.12rem; font-weight: 600; line-height: 1.45; color: var(--ink); }
+  .pub .authors { font-size: 0.9rem; color: var(--muted); }
+  .pub .authors .me { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent-2); text-underline-offset: 3px; }
+  .pub .venue { font-size: 0.86rem; color: var(--faint); font-style: italic; }
+  .pub .pub-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.5rem; }
+
+  .pub-note { font-size: 0.84rem; color: var(--faint); margin-top: 1.2rem; }
+
+  /* ═══ TIMELINE ═════════════════════════════════════ */
+  .timeline { position: relative; padding-left: 1.6rem; }
+  .timeline::before {
+    content: ''; position: absolute; left: 0; top: 10px; bottom: 10px;
+    width: 1px; background: var(--border);
+  }
+  .tl-item {
+    position: relative; display: grid;
+    grid-template-columns: 44px 1fr; gap: 1.05rem;
+    padding-bottom: 2.4rem; padding-left: 1.4rem;
+  }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-item::before {
+    content: ''; position: absolute; left: -1.6rem; top: 12px;
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent); border: 2px solid var(--bg);
+    box-shadow: 0 0 0 1px var(--accent-2);
+    transform: translateX(-4px);
+  }
+  .tl-logo {
+    width: 44px; height: 44px; border-radius: 10px; object-fit: contain;
+    background: var(--surface); border: 1px solid var(--border-soft); padding: 5px;
+    margin-top: 3px;
+  }
+  .tl-date {
+    font-size: 0.73rem; font-weight: 600; color: var(--accent);
+    letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.25rem;
+  }
+  .tl-title { font-family: var(--serif); font-size: 1.07rem; font-weight: 600; color: var(--ink); line-height: 1.35; }
+  .tl-org { font-size: 0.87rem; color: var(--muted); margin-bottom: 0.6rem; }
+  .tl-body { font-size: 0.9rem; color: var(--muted); line-height: 1.75; }
+  .tl-body ul { padding-left: 1.15rem; margin-top: 0.25rem; }
+  .tl-body li { margin-bottom: 0.35rem; }
+  .tl-body a { color: var(--accent); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.9rem; }
+  .chip {
+    font-size: 0.76rem; color: var(--ink-2); background: var(--surface);
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 0.32rem 0.8rem; display: inline-flex; align-items: center; gap: 0.4rem;
+  }
+  .chip::before { content: '🏆'; font-size: 0.72rem; }
+
+  /* ═══ NEWS ═════════════════════════════════════════ */
+  .news-list { display: flex; flex-direction: column; }
+  .news-item {
+    display: grid; grid-template-columns: 132px 1fr; gap: 1.1rem;
+    padding: 1.15rem 0; border-bottom: 1px solid var(--border-soft);
+  }
   .news-item:first-child { padding-top: 0; }
   .news-item:last-child { border-bottom: none; padding-bottom: 0; }
-
   .news-date {
-    font-size: 0.75rem;
-    font-weight: 500;
-    color: var(--accent);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    padding-top: 0.15rem;
+    font-size: 0.74rem; font-weight: 600; color: var(--accent);
+    letter-spacing: 0.07em; text-transform: uppercase; padding-top: 0.2rem;
     white-space: nowrap;
   }
-
-  .news-title {
-    font-family: var(--serif);
-    font-size: 1rem;
-    font-weight: 500;
-    color: var(--ink);
-    line-height: 1.4;
-    margin-bottom: 0.25rem;
-  }
-
-  .news-desc {
-    font-size: 0.88rem;
-    color: var(--ink-muted);
-    line-height: 1.7;
-  }
-
-  .news-tag {
-    display: inline-block;
-    font-size: 0.68rem;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-pale);
-    border: 0.5px solid var(--accent-light);
-    border-radius: 999px;
-    padding: 0.15rem 0.6rem;
-    margin-left: 0.5rem;
+  .news-title { font-family: var(--serif); font-size: 1.03rem; font-weight: 600; color: var(--ink); line-height: 1.4; margin-bottom: 0.25rem; }
+  .news-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.75; }
+  .news-desc a { color: var(--accent); }
+  .pill-new {
+    display: inline-block; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--bg); background: var(--accent);
+    border-radius: 999px; padding: 0.16rem 0.6rem; margin-left: 0.55rem;
     vertical-align: middle;
   }
 
-  .news-tag-new {
-    color: var(--cream);
-    background: var(--accent);
-    border-color: var(--accent);
+  /* ═══ CONTACT ══════════════════════════════════════ */
+  .contact-card {
+    background: var(--surface); border: 1px solid var(--border-soft);
+    border-radius: 20px; padding: clamp(1.8rem, 5vw, 3rem);
+    text-align: center;
+  }
+  .contact-card h2 { margin-bottom: 0.9rem; }
+  .contact-card p { color: var(--muted); max-width: 560px; margin: 0 auto 1.8rem; line-height: 1.8; }
+  .contact-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; }
+  .contact-meta { margin-top: 1.7rem; font-size: 0.85rem; color: var(--faint); }
+  .contact-meta a { color: var(--accent); text-decoration: none; }
+  .contact-meta a:hover { text-decoration: underline; }
+
+  /* ═══ TRAVEL ═══════════════════════════════════════ */
+  .travel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 0.9rem; }
+
+  .travel-card {
+    background: var(--surface); border: 1px solid var(--border-soft);
+    border-radius: 12px; overflow: hidden; cursor: pointer;
+    transition: border-color 0.2s, transform 0.18s, box-shadow 0.18s;
+    text-align: left; font-family: inherit; padding: 0; color: inherit;
+  }
+  .travel-card:hover { border-color: var(--accent-2); transform: translateY(-3px); box-shadow: var(--shadow); }
+  .travel-thumb {
+    width: 100%; aspect-ratio: 4/3; position: relative;
+    background: var(--surface-2); overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .travel-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s ease; }
+  .travel-card:hover .travel-thumb img { transform: scale(1.05); }
+  .thumb-placeholder { font-size: 2rem; opacity: 0.55; }
+  .photo-count {
+    position: absolute; bottom: 6px; right: 8px; font-size: 0.67rem; font-weight: 600;
+    color: #fff; background: rgba(26,24,22,0.6); backdrop-filter: blur(4px);
+    border-radius: 999px; padding: 0.14rem 0.55rem;
+  }
+  .travel-info { padding: 0.75rem 0.95rem; }
+  .travel-place { font-size: 0.88rem; font-weight: 600; color: var(--ink); }
+  .travel-sub { font-size: 0.74rem; color: var(--faint); line-height: 1.45; }
+
+  /* ═══ LIGHTBOX ═════════════════════════════════════ */
+  .lb-overlay {
+    display: none; position: fixed; inset: 0; z-index: 1000;
+    background: rgba(20,18,15,0.84); backdrop-filter: blur(8px);
+    align-items: center; justify-content: center; padding: 1.5rem;
+  }
+  .lb-overlay.open { display: flex; }
+  .lb-modal {
+    background: var(--bg); border-radius: 18px; border: 1px solid var(--border);
+    width: 100%; max-width: 880px; max-height: 90vh;
+    display: flex; flex-direction: column; overflow: hidden;
+    animation: scaleIn 0.22s ease;
+  }
+  @keyframes scaleIn { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: scale(1); } }
+  .lb-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 1.5rem; border-bottom: 1px solid var(--border-soft); flex-shrink: 0;
+  }
+  .lb-title { display: flex; align-items: center; gap: 0.6rem; font-family: var(--serif); font-size: 1.1rem; font-weight: 600; }
+  .lb-sub { font-size: 0.78rem; color: var(--faint); font-family: var(--sans); font-weight: 400; margin-top: 0.1rem; }
+  .lb-close {
+    width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border);
+    background: transparent; cursor: pointer; color: var(--ink-2); font-size: 1rem;
+    display: grid; place-items: center; transition: background 0.15s, color 0.15s;
+  }
+  .lb-close:hover { background: var(--ink); color: var(--bg); }
+  .lb-body { flex: 1; overflow-y: auto; padding: 1.35rem 1.5rem; }
+  .lb-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.75rem; }
+  .lb-empty { grid-column: 1 / -1; text-align: center; padding: 2rem; color: var(--faint); font-size: 0.88rem; }
+  .lb-img { position: relative; aspect-ratio: 1; border-radius: 10px; overflow: hidden; cursor: pointer; background: var(--surface); border: 1px solid var(--border-soft); }
+  .lb-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s; }
+  .lb-img:hover img { transform: scale(1.05); }
+
+  .viewer {
+    display: none; position: fixed; inset: 0; z-index: 1100;
+    background: rgba(10,9,8,0.93); align-items: center; justify-content: center;
+    flex-direction: column; gap: 1rem; padding: 2rem;
+  }
+  .viewer.open { display: flex; }
+  .viewer img { max-width: 100%; max-height: 78vh; border-radius: 10px; object-fit: contain; box-shadow: 0 20px 60px rgba(0,0,0,0.5); }
+  .viewer-close, .viewer-btn {
+    position: absolute; width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.08);
+    color: #fff; font-size: 1rem; cursor: pointer; display: grid; place-items: center;
+    transition: background 0.15s;
+  }
+  .viewer-close:hover, .viewer-btn:hover { background: rgba(255,255,255,0.2); }
+  .viewer-close { top: 1.25rem; right: 1.25rem; }
+  .viewer-nav { display: flex; align-items: center; gap: 1rem; }
+  .viewer-btn { position: static; }
+  .viewer-count { font-size: 0.82rem; color: rgba(255,255,255,0.55); min-width: 60px; text-align: center; }
+
+  /* ═══ FOOTER ═══════════════════════════════════════ */
+  footer {
+    border-top: 1px solid var(--border-soft);
+    padding: 2.2rem clamp(1.2rem, 5vw, 2rem);
+    max-width: var(--maxw); margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-copy { font-size: 0.8rem; color: var(--faint); }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 1.1rem; }
+  .footer-links a { font-size: 0.8rem; color: var(--faint); text-decoration: none; transition: color 0.15s; }
+  .footer-links a:hover { color: var(--accent); }
+
+  /* ═══ REVEAL ═══════════════════════════════════════ */
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.55s ease, transform 0.55s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ═══ RESPONSIVE ═══════════════════════════════════ */
+  @media (max-width: 960px) {
+    .nav-links {
+      position: fixed; top: var(--nav-h); left: 0; right: 0;
+      flex-direction: column; align-items: stretch; gap: 0.2rem;
+      background: var(--bg); border-bottom: 1px solid var(--border);
+      padding: 0.8rem 1.1rem 1.2rem;
+      box-shadow: 0 18px 30px rgba(26,24,22,0.08);
+      display: none;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { padding: 0.7rem 0.9rem; font-size: 0.95rem; border-radius: 10px; }
+    .nav-cv { margin: 0.5rem 0 0; text-align: center; justify-content: center; }
+    .hamburger { display: flex; }
+
+    #hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-media { max-width: 330px; width: 100%; }
+    .about-grid { grid-template-columns: 1fr; }
+    .projects { grid-template-columns: 1fr; }
   }
 
   @media (max-width: 560px) {
-    .news-item { grid-template-columns: 1fr; gap: 0.35rem; }
+    body { font-size: 16px; }
+    .news-item { grid-template-columns: 1fr; gap: 0.3rem; }
     .news-date { padding-top: 0; }
+    .tl-item { grid-template-columns: 1fr; gap: 0.6rem; }
+    .tl-logo { width: 40px; height: 40px; }
+    footer { flex-direction: column; align-items: flex-start; }
   }
 
-  /* ── TRAVEL ──────────────────────────────────────── */
-  .travel-intro {
-    font-size: 1rem;
-    color: var(--ink-muted);
-    line-height: 1.8;
-    margin-bottom: 2rem;
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+    .reveal { opacity: 1; transform: none; }
   }
 
-  .travel-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-    gap: 0.85rem;
-  }
-
-  .travel-card {
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-    border-radius: 12px;
-    padding: 0;
-    display: flex; flex-direction: column;
-    transition: border-color 0.2s, transform 0.18s, box-shadow 0.18s;
-    cursor: pointer;
-    overflow: hidden;
-    position: relative;
-  }
-
-  .travel-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(26,24,22,0.10);
-  }
-
-  .travel-card-thumb {
-    width: 100%;
-    aspect-ratio: 4/3;
-    background: var(--cream-dark);
-    overflow: hidden;
-    display: flex; align-items: center; justify-content: center;
-    position: relative;
-    flex-shrink: 0;
-  }
-
-  .travel-card-thumb img {
-    width: 100%; height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.3s ease;
-  }
-
-  .travel-card:hover .travel-card-thumb img {
-    transform: scale(1.04);
-  }
-
-  .travel-card-thumb .thumb-placeholder {
-    font-size: 2rem;
-    opacity: 0.5;
-  }
-
-  .travel-card-thumb .photo-count {
-    position: absolute;
-    bottom: 6px; right: 8px;
-    font-size: 0.68rem;
-    font-weight: 500;
-    color: #fff;
-    background: rgba(26,24,22,0.55);
-    backdrop-filter: blur(4px);
-    border-radius: 999px;
-    padding: 0.15rem 0.55rem;
-    letter-spacing: 0.03em;
-  }
-
-  .travel-card-thumb .add-hint {
-    position: absolute;
-    inset: 0;
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 0.3rem;
-    opacity: 0;
-    background: rgba(193,125,60,0.12);
-    transition: opacity 0.2s;
-    font-size: 0.72rem;
-    color: var(--accent);
-    font-weight: 500;
-  }
-
-  .travel-card:hover .add-hint { opacity: 1; }
-
-  .travel-card-info {
-    padding: 0.8rem 1rem;
-    display: flex; flex-direction: column; gap: 0.2rem;
-  }
-
-  .travel-emoji {
-    font-size: 1rem;
-    line-height: 1;
-  }
-
-  .travel-place {
-    font-size: 0.88rem;
-    font-weight: 500;
-    color: var(--ink);
-  }
-
-  .travel-state {
-    font-size: 0.72rem;
-    color: var(--ink-faint);
-    line-height: 1.4;
-  }
-
-  /* ── LIGHTBOX MODAL ──────────────────────────────── */
-  .lb-overlay {
-    display: none;
-    position: fixed; inset: 0; z-index: 1000;
-    background: rgba(20,18,15,0.82);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    align-items: center; justify-content: center;
-    padding: 1.5rem;
-  }
-
-  .lb-overlay.open { display: flex; }
-
-  .lb-modal {
-    background: var(--cream);
-    border-radius: 18px;
-    border: 0.5px solid var(--border-strong);
-    width: 100%;
-    max-width: 860px;
-    max-height: 90vh;
-    display: flex; flex-direction: column;
-    overflow: hidden;
-    animation: scaleIn 0.22s ease;
-  }
-
-  @keyframes scaleIn {
-    from { opacity: 0; transform: scale(0.96); }
-    to   { opacity: 1; transform: scale(1); }
-  }
-
-  .lb-header {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 1rem 1.5rem;
-    border-bottom: 0.5px solid var(--border);
-    flex-shrink: 0;
-  }
-
-  .lb-title {
-    display: flex; align-items: center; gap: 0.6rem;
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    font-weight: 500;
-    color: var(--ink);
-  }
-
-  .lb-title-emoji { font-size: 1.2rem; }
-
-  .lb-subtitle {
-    font-size: 0.78rem;
-    color: var(--ink-faint);
-    font-family: var(--sans);
-    font-weight: 400;
-    margin-top: 0.1rem;
-  }
-
-  .lb-close {
-    width: 32px; height: 32px;
-    border-radius: 50%;
-    border: 0.5px solid var(--border-strong);
-    background: transparent;
-    cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    color: var(--ink-muted);
-    font-size: 1rem;
-    transition: background 0.15s, color 0.15s;
-    flex-shrink: 0;
-  }
-
-  .lb-close:hover { background: var(--ink); color: var(--cream); }
-
-  .lb-body {
-    flex: 1; overflow-y: auto;
-    padding: 1.25rem 1.5rem;
-    display: flex; flex-direction: column; gap: 1.25rem;
-  }
-
-  /* Upload zone */
-  .lb-upload-zone {
-    border: 1.5px dashed var(--accent-light);
-    border-radius: 12px;
-    padding: 1.25rem;
-    text-align: center;
-    cursor: pointer;
-    transition: background 0.18s, border-color 0.18s;
-    background: var(--accent-pale);
-    flex-shrink: 0;
-  }
-
-  .lb-upload-zone:hover, .lb-upload-zone.drag-over {
-    background: #F0D9BE;
-    border-color: var(--accent);
-  }
-
-  .lb-upload-zone input[type="file"] { display: none; }
-
-  .lb-upload-icon { font-size: 1.5rem; margin-bottom: 0.3rem; }
-
-  .lb-upload-text {
-    font-size: 0.82rem;
-    color: var(--ink-muted);
-    line-height: 1.5;
-  }
-
-  .lb-upload-text strong {
-    color: var(--accent);
-    font-weight: 500;
-  }
-
-  /* Gallery grid */
-  .lb-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-    gap: 0.75rem;
-  }
-
-  .lb-gallery-empty {
-    text-align: center;
-    padding: 2rem;
-    color: var(--ink-faint);
-    font-size: 0.88rem;
-    grid-column: 1 / -1;
-  }
-
-  .lb-img-wrap {
-    position: relative;
-    aspect-ratio: 1;
-    border-radius: 10px;
-    overflow: hidden;
-    cursor: pointer;
-    background: var(--cream-dark);
-    border: 0.5px solid var(--border);
-  }
-
-  .lb-img-wrap img {
-    width: 100%; height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: transform 0.25s ease;
-  }
-
-  .lb-img-wrap:hover img { transform: scale(1.05); }
-
-  .lb-img-del {
-    position: absolute; top: 6px; right: 6px;
-    width: 24px; height: 24px;
-    border-radius: 50%;
-    background: rgba(20,18,15,0.6);
-    color: #fff;
-    border: none;
-    cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 0.75rem;
-    opacity: 0;
-    transition: opacity 0.15s;
-    line-height: 1;
-  }
-
-  .lb-img-wrap:hover .lb-img-del { opacity: 1; }
-
-  /* Full-size viewer */
-  .lb-viewer {
-    display: none;
-    position: fixed; inset: 0; z-index: 1100;
-    background: rgba(10,9,8,0.92);
-    align-items: center; justify-content: center;
-    flex-direction: column;
-    gap: 1rem;
-    padding: 2rem;
-  }
-
-  .lb-viewer.open { display: flex; }
-
-  .lb-viewer img {
-    max-width: 100%; max-height: 80vh;
-    border-radius: 10px;
-    object-fit: contain;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-  }
-
-  .lb-viewer-close {
-    position: absolute; top: 1.25rem; right: 1.25rem;
-    width: 38px; height: 38px;
-    border-radius: 50%;
-    border: 0.5px solid rgba(255,255,255,0.2);
-    background: rgba(255,255,255,0.08);
-    color: #fff;
-    font-size: 1.1rem;
-    cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    transition: background 0.15s;
-  }
-
-  .lb-viewer-close:hover { background: rgba(255,255,255,0.18); }
-
-  .lb-viewer-nav {
-    display: flex; align-items: center; gap: 1rem;
-  }
-
-  .lb-viewer-btn {
-    width: 40px; height: 40px;
-    border-radius: 50%;
-    border: 0.5px solid rgba(255,255,255,0.2);
-    background: rgba(255,255,255,0.08);
-    color: #fff;
-    font-size: 1rem;
-    cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    transition: background 0.15s;
-  }
-
-  .lb-viewer-btn:hover { background: rgba(255,255,255,0.18); }
-
-  .lb-viewer-counter {
-    font-size: 0.82rem;
-    color: rgba(255,255,255,0.5);
-    min-width: 60px;
-    text-align: center;
-  }
-
-  /* ── FOOTER ──────────────────────────────────────── */
-  footer {
-    border-top: 0.5px solid var(--border);
-    padding: 2.5rem clamp(1.5rem, 5vw, 4rem);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 1rem;
-    max-width: 780px;
-    margin: 0 auto;
-  }
-
-  .footer-copy {
-    font-size: 0.8rem;
-    color: var(--ink-faint);
-  }
-
-  .footer-links {
-    display: flex; gap: 1rem;
-  }
-
-  .footer-links a {
-    font-size: 0.8rem;
-    color: var(--ink-faint);
-    text-decoration: none;
-    transition: color 0.15s;
-  }
-
-  .footer-links a:hover { color: var(--accent); }
-
-  /* ── ANIMATIONS ──────────────────────────────────── */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(18px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  .fade-up {
-    opacity: 0;
-    animation: fadeUp 0.6s ease forwards;
-  }
-
-  .delay-1 { animation-delay: 0.1s; }
-  .delay-2 { animation-delay: 0.22s; }
-  .delay-3 { animation-delay: 0.34s; }
-  .delay-4 { animation-delay: 0.46s; }
-
-  /* scrolled-in reveals */
-  .reveal {
-    opacity: 0;
-    transform: translateY(16px);
-    transition: opacity 0.55s ease, transform 0.55s ease;
-  }
-  .reveal.visible {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* ── RESPONSIVE NAV ──────────────────────────────── */
-  @media (max-width: 600px) {
-    .nav-links { display: none; }
+  @media print {
+    header, #progress, .hamburger, .hero-media, .travel-section, #travel, .lb-overlay, .viewer, footer .footer-links { display: none !important; }
+    body { background: #fff; font-size: 11pt; }
+    section { padding: 1rem 0; border: none; page-break-inside: avoid; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    a { text-decoration: none; color: inherit; }
   }
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="#hero">Hitesh Nagar</a>
-  <ul class="nav-links">
-    <li><a href="#research">About</a></li>
-    <li><a href="#news">News</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#locations">Travel</a></li>
-  </ul>
-</nav>
+<a class="skip-link" href="#about">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+
+<!-- ═══ NAV ═══ -->
+<header>
+  <nav class="nav-inner" aria-label="Main">
+    <a class="logo" href="#hero">
+      <span class="mark" aria-hidden="true">HN</span>
+      Hitesh Nagar
+    </a>
+
+    <button class="hamburger" id="menuBtn" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navMenu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="nav-cv" href="Hitesh_Nagar_CV.pdf" data-cv target="_blank" rel="noopener">CV ↓</a></li>
+    </ul>
+  </nav>
+</header>
 
 <main>
 
-<!-- HERO -->
-<section id="hero" style="border-top: none;">
-  <div class="hero-label fade-up">AI · Deep Learning · Biology</div>
-  <h1 class="fade-up delay-1">Hitesh Nagar<br/><em>Researcher</em></h1>
-  <p class="hero-desc fade-up delay-2">
-    Working on foundation models for biology(Protein Sequence & Structure).
-  </p>
-  <div class="hero-links fade-up delay-3">
-    <a class="btn btn-primary" href="https://www.linkedin.com/in/hiteshnagar" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-      LinkedIn
-    </a>
-    <a class="btn" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-      GitHub
-    </a>
-    <a class="btn" href="#" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
-      Download CV
-    </a>
-    <a class="btn" href="mailto:Hiteshnagar.work@gmail.com">
-      <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-      Email
-    </a>
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-copy">
+    <div class="status"><span class="dot" aria-hidden="true"></span> Open to PhD positions · 2027 intake</div>
+    <h1>Hitesh Nagar,<br /><em>AI for biology</em></h1>
+    <p class="hero-role">Project Associate · CSIR-IGIB, New Delhi</p>
+    <p class="hero-lead">
+      I work on applying machine learning and deep learning techniques to biological problems,
+      particularly in the areas of <strong>protein and genomics research</strong>.
+      My work involves developing deep learning models for tasks such as
+      <strong>protein structure prediction</strong>, <strong>mutation effect prediction</strong>,
+      and various other computational biology applications.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:Hiteshnagar.work@gmail.com">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Email me
+      </a>
+      <a class="btn" href="Hitesh_Nagar_CV.pdf" data-cv target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+        Curriculum Vitae
+      </a>
+      <a class="btn" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        GitHub
+      </a>
+      <a class="btn" href="https://www.linkedin.com/in/hiteshnagar" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-media">
+    <div class="photo-frame" id="photoFrame">
+      <div class="photo-fallback">
+        <span class="initials" aria-hidden="true">HN</span>
+        <p>Add a professional headshot at <b>photos/headshot.png</b> and it appears here automatically.</p>
+      </div>
+      <img src="photos/headshot.png" data-fallback="photos/headshot.jpg" alt="Portrait of Hitesh Nagar" id="headshot" />
+      <div class="photo-tag">
+        <span class="flag" aria-hidden="true">◆</span>
+        <span><b>Hitesh Nagar</b> · New Delhi, India</span>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ABOUT / RESEARCH -->
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="reveal">
+    <p class="eyebrow">About</p>
+    <h2>Who I am</h2>
+
+    <div class="about-grid">
+      <div class="prose">
+        <p>
+          I am a <strong>Project Associate at CSIR-Institute of Genomics and Integrative Biology
+          (CSIR-IGIB)</strong>, New Delhi, where I work on protein foundational models, generative
+          models, and graph neural networks for protein research. Before this, I completed a
+          <strong>B.E. in Information Technology from MBM University, Jodhpur</strong>.
+        </p>
+        <p>
+          My research sits at the intersection of <strong>deep learning and biology</strong>: I am
+          interested in how sequence and structure models can be combined to understand proteins,
+          and how those representations can be used to interpret the ~70 million genetic variants
+          we carry. Alongside research, I build internal software tools that make day-to-day lab
+          work faster, and I contribute to open-source bioinformatics software.
+        </p>
+        <p>
+          I am currently preparing <strong>PhD applications for the 2027 intake</strong>, looking for
+          groups working on ML for Biology, Graph Neural Networks, and generative models for
+          proteins. If that sounds like your lab, I would be glad to hear from you.
+        </p>
+      </div>
+
+      <aside class="facts" aria-label="Quick facts">
+        <dl>
+          <dt>Role</dt><dd>Project Associate, CSIR-IGIB</dd>
+          <dt>Based in</dt><dd>New Delhi, India</dd>
+          <dt>Degree</dt><dd>B.E. Information Technology, MBM University (2021–2025)</dd>
+          <dt>Focus</dt><dd>Protein foundation models · variant effect prediction</dd>
+          <dt>Email</dt><dd><a href="mailto:Hiteshnagar.work@gmail.com">Hiteshnagar.work@gmail.com</a></dd>
+          <dt>Status</dt><dd>Available for PhD interviews</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ RESEARCH ═══ -->
 <section id="research">
   <div class="reveal">
-    <p class="section-label">About</p>
-    <h2>Who I am</h2>
-    <p class="about-body">
-      I work on deep learning for computational biology — protein structure prediction, 
-      foundation models, and representation learning.
+    <p class="eyebrow">Research</p>
+    <h2>What I work on</h2>
+    <p class="section-lead">
+      Proteins are the molecular machines of the cell, and their behaviour is written in their
+      amino-acid sequence and folded 3D shape. My work asks a simple question:
+      <em>can we learn representations of proteins good enough to predict what a mutation will do?</em>
     </p>
-    <p class="about-body">
-      When not training models, I contribute to open-source bioinformatics software.
-    </p>
+
   </div>
 
-  <div class="about-grid reveal" style="animation-delay:0.1s">
-    <div class="about-card">
-      <div class="about-card-label">Research</div>
-      <div class="about-card-value">AI4Science</div>
-    </div>
-    <div class="about-card">
-      <div class="about-card-label">Status</div>
-      <div class="about-card-value">Project Associate , CSIR-IGIB</div>
-    </div>
-    <div class="about-card">
-      <div class="about-card-label">Contact</div>
-      <div class="about-card-value">Hiteshnagar.work@gmail.com</div>
-    </div>
-    <div class="about-card">
-      <div class="about-card-label">Based in</div>
-      <div class="about-card-value">New Delhi, India</div>
+  <div class="reveal">
+    <h3 class="sub-label">Selected projects</h3>
+    <div class="projects">
+
+      <article class="project-card project-card--wide">
+        <a class="project-shot" href="https://hiteshnagar2611.github.io/ClinView/" target="_blank" rel="noopener"
+           aria-label="Open the live ClinView demo in a new tab">
+          <img src="assets/clinview.png" alt="Screenshot of ClinView: 197 TP53 missense variants mapped as coloured spheres on the AlphaFold 3D structure" loading="lazy" />
+          <span class="shot-hover"><span>Open live demo ↗</span></span>
+        </a>
+        <div>
+          <span class="kicker">Genomics · Structural biology</span>
+          <h3>ClinView — ClinVar missense 3D visualizer</h3>
+          <p>
+            Interactive browser tool that maps ClinVar missense variants onto AlphaFold structures,
+            combining ClinVar, UniProt, AlphaFold DB and AlphaMissense scores — entirely client-side,
+            no server required. Enter any gene to explore its variants in 3D.
+          </p>
+          <div class="tags">
+            <span class="tag">ClinVar</span>
+            <span class="tag">AlphaFold</span>
+            <span class="tag">AlphaMissense</span>
+            <span class="tag">3D visualization</span>
+          </div>
+          <div class="project-links-row">
+            <a class="project-link" href="https://hiteshnagar2611.github.io/ClinView/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a class="project-link" href="https://github.com/hiteshnagar2611/ClinView" target="_blank" rel="noopener">Source code ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <span class="kicker">Tools · Structural biology</span>
+        <h3>PPM3 Server GUI</h3>
+        <div class="project-thumb" data-thumb>
+          <div class="thumb-fallback"><span class="emoji" aria-hidden="true">🖥️</span></div>
+          <img src="assets/ppm3.jpg" alt="PPM3 Server GUI screenshot" loading="lazy" />
+        </div>
+        <p>
+          A desktop GUI for running and monitoring PPM3 (Positioning of Proteins in Membranes)
+          server jobs in the lab.
+        </p>
+        <div class="tags"><span class="tag">Desktop GUI</span><span class="tag">Structural biology</span><span class="tag">Lab tooling</span></div>
+      </article>
+
+      <article class="project-card">
+        <span class="kicker">Web development · 2024</span>
+        <h3>APANIBUS</h3>
+        <div class="project-thumb" data-thumb>
+          <div class="thumb-fallback"><span class="emoji" aria-hidden="true">🚌</span></div>
+          <img src="assets/apanibus.png" alt="APANIBUS web app screenshot" loading="lazy" />
+        </div>
+        <p>
+          Web app for finding local transport (city bus routes) in Jodhpur — built as a
+          6th-semester minor project, with updates in progress.
+        </p>
+        <div class="tags"><span class="tag">Web app</span><span class="tag">Minor project</span><span class="tag">Jodhpur</span></div>
+      </article>
+
+      <article class="project-card">
+        <span class="kicker">Embedded · Robotics · 2022</span>
+        <h3>Simple Line Follower Robot</h3>
+        <div class="project-thumb" data-thumb>
+          <div class="thumb-fallback"><span class="emoji" aria-hidden="true">🤖</span></div>
+          <img src="assets/line-follower.jpg" alt="Line follower robot photo" loading="lazy" />
+        </div>
+        <p>
+          Arduino-based line-follower built for the ESRC club competition — finished 8th with a
+          100% score, working with microprocessors, sensors and motors.
+        </p>
+        <div class="tags"><span class="tag">Arduino</span><span class="tag">C / C++</span><span class="tag">Sensors</span></div>
+      </article>
+
     </div>
   </div>
 
-  <div class="reveal" style="animation-delay:0.15s">
-    <p class="section-label" style="margin-top:2rem">Research Skills</p>
-    <div class="skills-grid">
-      <span class="skill-tag">Deep Learning</span>
-      <span class="skill-tag">PyTorch</span>
-      <span class="skill-tag">TensorFlow</span>
-      <span class="skill-tag">Python</span>
-      <span class="skill-tag">Bioinformatics</span>
-      <span class="skill-tag">Graph Neural Networks</span>
-      <span class="skill-tag">Generative Models</span>
-      <span class="skill-tag">AlphaFold</span>
-      <span class="skill-tag">Scikit-learn</span>
-      <span class="skill-tag">NumPy / Pandas</span>
-      <span class="skill-tag">Linux</span>
-      <span class="skill-tag">Git / GitHub</span>
+  <div class="reveal">
+    <h3 class="sub-label">Skills &amp; tools</h3>
+    <div class="skills">
+      <span class="skill">Deep Learning</span>
+      <span class="skill">PyTorch</span>
+      <span class="skill">TensorFlow</span>
+      <span class="skill">Python</span>
+      <span class="skill">Graph Neural Networks</span>
+      <span class="skill">Generative Models</span>
+      <span class="skill">AlphaFold</span>
+      <span class="skill">Scikit-learn</span>
+      <span class="skill">NumPy / Pandas</span>
+      <span class="skill">Linux</span>
+      <span class="skill">Git / GitHub</span>
     </div>
   </div>
 </section>
 
-<!-- NEWS -->
-<section id="news">
+<!-- ═══ PUBLICATIONS ═══ -->
+<section id="publications">
   <div class="reveal">
-    <p class="section-label">News</p>
-    <h2>Latest updates</h2>
-    <div class="news-list">
+    <p class="eyebrow">Publications</p>
+    <h2>Papers &amp; presentations</h2>
+    <p class="section-lead">
+      Peer-reviewed work at India's premier data science conference, in the AI for Biology track.
+    </p>
 
-      <div class="news-item">
-        <div class="news-date">Jan 2026</div>
+    <article class="pub">
+      <div class="pub-badges">
+        <span class="badge badge-accept">Accepted</span>
+        <span class="badge badge-poster">Poster</span>
+        <span class="badge badge-track">AI for Biology Track</span>
+      </div>
+      <h3>Integrating Protein &amp; DNA Foundational Models for Variant Pathogenicity Prediction</h3>
+      <p class="authors">
+        <span class="me">Hitesh Nagar</span>, Aryan Arora, Ashutosh Modi, Lipi Thukral
+      </p>
+      <p class="venue">
+        ACM IKDD International Conference on Data Science (CODS 2026), 13–16 December 2026,
+        Dhirubhai Ambani University, Gandhinagar, India
+      </p>
+      <div class="pub-links">
+        <a class="btn" href="https://ikdd.acm.org/cods-2026/accepted-papers.php" target="_blank" rel="noopener">Accepted papers ↗</a>
+        <a class="btn" href="https://ikdd.acm.org/cods-2026/" target="_blank" rel="noopener">Conference site ↗</a>
+      </div>
+    </article>
+
+    <p class="pub-note">
+      Full list of publications and citations will be available on Google Scholar — link coming soon.
+    </p>
+  </div>
+</section>
+
+<!-- ═══ EXPERIENCE & EDUCATION ═══ -->
+<section id="experience">
+  <div class="reveal">
+    <p class="eyebrow">Experience</p>
+    <h2>Where I've worked</h2>
+
+    <div class="timeline">
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/csir.png" alt="" />
         <div>
-          <div class="news-title">Joined CSIR-IGIB as a Research Associate<span class="news-tag news-tag-new">New</span></div>
-          <p class="news-desc">
-            Started working on protein foundational models, generative models, and graph convolutional networks at the Institute of Genomics and Integrative Biology, New Delhi.
-          </p>
+          <div class="tl-date">Jan 2026 – Present</div>
+          <div class="tl-title">Project Associate</div>
+          <div class="tl-org">CSIR-Institute of Genomics and Integrative Biology · New Delhi</div>
+          <div class="tl-body">
+            <ul>
+              <li>Working on protein foundational models, generative models, and graph convolutional networks for protein research.</li>
+              <li>Building internal software tools that streamline daily lab workflows.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/secure.png" alt="" />
+        <div>
+          <div class="tl-date">Jul 2025 – Jan 2026</div>
+          <div class="tl-title">Graduate Engineer Trainee — Network Security</div>
+          <div class="tl-org">Secure Meters · Udaipur</div>
+          <div class="tl-body">
+            <ul>
+              <li>Secured computer networks by configuring firewalls and switches and applying cybersecurity best practices.</li>
+              <li>Resolved 50+ tickets per month, ensuring system integrity and uptime.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/iith.png" alt="" />
+        <div>
+          <div class="tl-date">Jun 2024 – Jul 2024</div>
+          <div class="tl-title">Summer Intern</div>
+          <div class="tl-org">IIT Hyderabad</div>
+          <div class="tl-body">
+            <ul>
+              <li>Built and optimized a dataset of 15K+ code samples for API misuse prediction, improving model training efficiency.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/iitp.png" alt="" />
+        <div>
+          <div class="tl-date">Jun 2024 – Jul 2024</div>
+          <div class="tl-title">Computer Vision Intern</div>
+          <div class="tl-org">IIT Patna</div>
+          <div class="tl-body">
+            <ul>
+              <li>Reduced recognition errors by 26% and improved text accuracy by 18% in supermarket product identification.</li>
+              <li>Implemented skeletonization, binary conversion, and fine-tuned ABINET on a self-made dataset of 250K+ images across 500+ brand classes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/iitgoa.png" alt="" />
+        <div>
+          <div class="tl-date">Jan 2024 – Feb 2024</div>
+          <div class="tl-title">NSM Intern</div>
+          <div class="tl-org">IIT Goa</div>
+          <div class="tl-body">
+            <ul>
+              <li>Developed and optimized C++ code for a CFD solver using Kokkos for performance portability across NVIDIA, AMD, and Intel GPUs.</li>
+              <li>Converted CUDA/OpenACC code to Kokkos with OpenMP support.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/iitj.png" alt="" />
+        <div>
+          <div class="tl-date">Jun 2023 – Jul 2023</div>
+          <div class="tl-title">Project Intern</div>
+          <div class="tl-org">IIT Jodhpur</div>
+          <div class="tl-body">
+            <ul>
+              <li>Deployed a desktop application for text annotation in 10+ Indian regional languages; improved annotation accuracy by 40%.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/ongc.png" alt="" />
+        <div>
+          <div class="tl-date">Jun 2023 – Jul 2023</div>
+          <div class="tl-title">Summer Trainee</div>
+          <div class="tl-org">ONGC</div>
+          <div class="tl-body">
+            <ul>
+              <li>Led development of ML models for facies identification from well logs, boosting accuracy by 30% and efficiency by 40%.</li>
+            </ul>
+          </div>
         </div>
       </div>
 
     </div>
   </div>
-</section>
 
-<!-- EDUCATION -->
-<section id="education">
   <div class="reveal">
-    <p class="section-label">Education</p>
-    <h2>Academic background</h2>
+    <h3 class="sub-label">Education</h3>
     <div class="timeline">
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/mbm.png" alt="MBM University" />
+      <div class="tl-item">
+        <img class="tl-logo" src="logos/mbm.png" alt="" />
         <div>
-          <div class="timeline-date">2021 – 2025</div>
-          <div class="timeline-title">B.E. in Information Technology</div>
-          <div class="timeline-org">MBM University, Jodhpur, Rajasthan</div>
-          <div class="timeline-body">
-            <p style="margin-top:0.5rem;font-size:0.85rem;color:var(--ink-faint);">Relevant courses: Data Structures &amp; Algorithms · DBMS · AI &amp; ML · Computer Networks · Software Engineering · OOP</p>
-            <div class="achievements" style="margin-top:1rem">
-              <span class="achievement-chip">2nd @ Smart India Hackathon '23</span>
-              <span class="achievement-chip">NCVPRIPG '23</span>
-              <span class="achievement-chip">GATE '24 Qualified</span>
-              <span class="achievement-chip">2nd Neural Showdown @ ENCARTA '23</span>
+          <div class="tl-date">2021 – 2025</div>
+          <div class="tl-title">B.E. in Information Technology</div>
+          <div class="tl-org">MBM University, Jodhpur, Rajasthan</div>
+          <div class="tl-body">
+            <p>GPA: 7.25 / 10</p>
+            <p style="margin-top:0.5rem;font-size:0.85rem;color:var(--faint);">
+              Relevant courses: Data Structures &amp; Algorithms · DBMS · AI &amp; ML · Computer Networks · Software Engineering · OOP
+            </p>
+            <div class="chips">
+              <span class="chip">2nd @ Smart India Hackathon '23</span>
+              <span class="chip">NCVPRIPG '23</span>
+              <span class="chip">GATE '24 Qualified</span>
+              <span class="chip">2nd Neural Showdown @ ENCARTA '23</span>
             </div>
           </div>
         </div>
@@ -1077,112 +1061,24 @@
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience">
+<!-- ═══ NEWS ═══ -->
+<section id="news">
   <div class="reveal">
-    <p class="section-label">Experience</p>
-    <h2>Where I've worked</h2>
-    <div class="timeline">
+    <p class="eyebrow">News</p>
+    <h2>Latest updates</h2>
 
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/csir.png" alt="CSIR-IGIB" />
-        <div>
-          <div class="timeline-date">Jan 2026 – Present</div>
-          <div class="timeline-title">Project Associate</div>
-          <div class="timeline-org">CSIR-IGIB · New Delhi</div>
-          <div class="timeline-body">
-            <ul>
-              <li>Working on Protein Foundational Models, Generative Models, and Graph Convolutional Networks for protein research.</li>
-              <li>Building internal software tools that streamline daily lab workflows.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <div class="news-list">
 
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/secure.png" alt="Secure Meters" />
+      <div class="news-item">
+        <div class="news-date">Oct 2026</div>
         <div>
-          <div class="timeline-date">Jul 2025 – Jan 2026</div>
-          <div class="timeline-title">Graduate Engineer Trainee — Network Security</div>
-          <div class="timeline-org">Secure Meters · Udaipur</div>
-          <div class="timeline-body">
-            <ul>
-              <li>Managed and secured computer networks by configuring firewalls and switches, applying cybersecurity best practices.</li>
-              <li>Resolved issues, ensuring system integrity and uptime.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/iith.png" alt="IIT Hyderabad" />
-        <div>
-          <div class="timeline-date">Jun 2024 – Jul 2024</div>
-          <div class="timeline-title">Summer Intern</div>
-          <div class="timeline-org">IIT Hyderabad</div>
-          <div class="timeline-body">
-            <ul>
-              <li>Make a dataset of 15K+ code samples for API misuse prediction, improving model training efficiency.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/iitp.png" alt="IIT Patna" />
-        <div>
-          <div class="timeline-date">Jun 2024 – Jul 2024</div>
-          <div class="timeline-title">Computer Vision Intern</div>
-          <div class="timeline-org">IIT Patna</div>
-          <div class="timeline-body">
-            <ul>
-              <li>Reduced recognition errors by 26% and improved text accuracy by 18% in supermarket product identification.</li>
-              <li>Implemented skeletonization, binary conversion, and fine-tuned ABINET on our self-made dataset of 250K+ images across 500+ brand classes.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/iitgoa.png" alt="IIT Goa" />
-        <div>
-          <div class="timeline-date">Jan 2024 – Feb 2024</div>
-          <div class="timeline-title">NSM Intern</div>
-          <div class="timeline-org">IIT Goa</div>
-          <div class="timeline-body">
-            <ul>
-              <li>Write and optimized C++ code for a CFD Solver using Kokkos for performance portability across NVIDIA, AMD, and Intel GPUs.</li>
-              <li>Converted CUDA/OpenACC code to Kokkos with OpenMP support.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/iitj.png" alt="IIT Jodhpur" />
-        <div>
-          <div class="timeline-date">Jun 2023 – Jul 2023</div>
-          <div class="timeline-title">Project Intern</div>
-          <div class="timeline-org">IIT Jodhpur</div>
-          <div class="timeline-body">
-            <ul>
-              <li>Made a desktop application for text annotation in 10+ Indian regional languages.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <img class="timeline-logo" src="logos/ongc.png" alt="ONGC" />
-        <div>
-          <div class="timeline-date">Jun 2023 – Jul 2023</div>
-          <div class="timeline-title">Summer Trainee</div>
-          <div class="timeline-org">ONGC</div>
-          <div class="timeline-body">
-            <ul>
-              <li>ML models for facies identification from well logs, boosting accuracy by 30% and efficiency by 40%.</li>
-            </ul>
-          </div>
+          <div class="news-title">Poster accepted at CODS 2026<span class="pill-new">New</span></div>
+          <p class="news-desc">
+            Our paper <em>“Integrating Protein &amp; DNA Foundational Models for Variant Pathogenicity
+            Prediction”</em> was accepted in the AI for Biology track and will be presented as a poster
+            at CODS 2026, Gandhinagar (13–16 Dec).
+            <a href="https://ikdd.acm.org/cods-2026/accepted-papers.php" target="_blank" rel="noopener">Details ↗</a>
+          </p>
         </div>
       </div>
 
@@ -1190,345 +1086,304 @@
   </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="projects">
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
   <div class="reveal">
-    <p class="section-label">Projects</p>
-    <h2>Selected work</h2>
-    <div class="projects-grid">
-
-      <div class="project-card" style="cursor:default;">
-        <div class="project-icon">🧬</div>
-        <div>
-          <div class="project-sub">Deep Learning · Biology</div>
-          <div class="project-title">Protein Structure Prediction</div>
-        </div>
-        <p class="project-desc">
-          Graph neural networks for protein structure and function prediction.
-        </p>
-        <div class="project-tags">
-          <span class="project-tag">PyTorch</span>
-          <span class="project-tag">GNN</span>
-          <span class="project-tag">AlphaFold</span>
-        </div>
-        <a class="project-link" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">
-          GitHub
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    <div class="contact-card">
+      <p class="eyebrow" style="justify-content:center;">Contact</p>
+      <h2>Let's talk research</h2>
+      <p>
+        I am applying for PhD positions for the <strong>2027 intake</strong> in computational
+        biology, machine learning for proteins, and bioinformatics. I am always happy to talk about
+        research, collaborations, or opportunities — the fastest way to reach me is email.
+      </p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:Hiteshnagar.work@gmail.com">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Hiteshnagar.work@gmail.com
         </a>
+        <a class="btn" href="Hitesh_Nagar_CV.pdf" data-cv target="_blank" rel="noopener">Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/hiteshnagar" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">GitHub</a>
       </div>
-
-      <div class="project-card" style="cursor:default;">
-        <div class="project-icon">🧠</div>
-        <div>
-          <div class="project-sub">Transformers · Representation Learning</div>
-          <div class="project-title">Protein Foundation Models</div>
-        </div>
-        <p class="project-desc">
-          Self-supervised pre-training for protein sequence and structure representations.
-        </p>
-        <div class="project-tags">
-          <span class="project-tag">Transformers</span>
-          <span class="project-tag">ESM</span>
-          <span class="project-tag">Self-Supervised</span>
-        </div>
-        <a class="project-link" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">
-          GitHub
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <div class="project-card" style="cursor:default;">
-        <div class="project-icon">✍️</div>
-        <div>
-          <div class="project-sub">Computer Vision</div>
-          <div class="project-title">Writer Verification</div>
-        </div>
-        <p class="project-desc">
-          Siamese network for handwritten document authentication. AUC 0.85. NCVPRIPG '23.
-        </p>
-        <div class="project-tags">
-          <span class="project-tag">PyTorch</span>
-          <span class="project-tag">Siamese</span>
-          <span class="project-tag">OpenCV</span>
-        </div>
-        <a class="project-link" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">
-          GitHub
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
-      <div class="project-card" style="cursor:default;">
-        <div class="project-icon">📊</div>
-        <div>
-          <div class="project-sub">NLP · Software Engineering</div>
-          <div class="project-title">API Misuse Prediction</div>
-        </div>
-        <p class="project-desc">
-          Dataset of 15K+ code samples for predicting API misuse patterns.
-        </p>
-        <div class="project-tags">
-          <span class="project-tag">Python</span>
-          <span class="project-tag">NLP</span>
-          <span class="project-tag">Scikit-learn</span>
-        </div>
-        <a class="project-link" href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">
-          GitHub
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-
+      <p class="contact-meta">
+        New Delhi, India · <a href="#travel">photos from my travels ↓</a>
+      </p>
     </div>
   </div>
 </section>
 
-<!-- TRAVEL -->
-<section id="locations">
+<!-- ═══ TRAVEL ═══ -->
+<section id="travel" class="travel-section">
   <div class="reveal">
-    <p class="section-label">Travel</p>
+    <p class="eyebrow">Beyond the lab</p>
     <h2>Places I've been</h2>
-    <p class="travel-intro">
-      When I'm not training models, I'm exploring new places across India. 
-      Click any city to view photos.
+    <p class="section-lead">
+      When I'm not training models, I'm exploring new places across India. Click any city to view photos.
     </p>
-    <div class="travel-grid" id="travelGrid">
-      <!-- cards injected by JS -->
-    </div>
+    <div class="travel-grid" id="travelGrid"></div>
   </div>
 </section>
 
-<!-- LIGHTBOX MODAL -->
-<div class="lb-overlay" id="lbOverlay">
+<!-- ═══ LIGHTBOX ═══ -->
+<div class="lb-overlay" id="lbOverlay" role="dialog" aria-modal="true" aria-label="Photo gallery">
   <div class="lb-modal">
     <div class="lb-header">
       <div>
-        <div class="lb-title">
-          <span class="lb-title-emoji" id="lbEmoji"></span>
-          <span id="lbName"></span>
-        </div>
-        <div class="lb-subtitle" id="lbSub"></div>
+        <div class="lb-title"><span id="lbEmoji"></span><span id="lbName"></span></div>
+        <div class="lb-sub" id="lbSub"></div>
       </div>
-      <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+      <button class="lb-close" id="lbClose" aria-label="Close gallery">✕</button>
     </div>
-    <div class="lb-body">
-      <div class="lb-gallery" id="lbGallery">
-      </div>
-    </div>
+    <div class="lb-body"><div class="lb-gallery" id="lbGallery"></div></div>
   </div>
 </div>
 
-<!-- FULL-SIZE VIEWER -->
-<div class="lb-viewer" id="lbViewer">
-  <button class="lb-viewer-close" id="lbViewerClose" aria-label="Close viewer">✕</button>
-  <img id="lbViewerImg" src="" alt="Travel photo" />
-  <div class="lb-viewer-nav">
-    <button class="lb-viewer-btn" id="lbPrev" aria-label="Previous">←</button>
-    <span class="lb-viewer-counter" id="lbCounter"></span>
-    <button class="lb-viewer-btn" id="lbNext" aria-label="Next">→</button>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Full size photo">
+  <button class="viewer-close" id="viewerClose" aria-label="Close viewer">✕</button>
+  <img id="viewerImg" src="" alt="Travel photo" />
+  <div class="viewer-nav">
+    <button class="viewer-btn" id="viewerPrev" aria-label="Previous photo">←</button>
+    <span class="viewer-count" id="viewerCount"></span>
+    <button class="viewer-btn" id="viewerNext" aria-label="Next photo">→</button>
   </div>
 </div>
 
 </main>
 
+<!-- ═══ FOOTER ═══ -->
 <footer>
-  <p class="footer-copy">© 2026 Hitesh Nagar</p>
+  <p class="footer-copy">© <span id="year">2026</span> Hitesh Nagar · Project Associate, CSIR-IGIB</p>
   <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="Hitesh_Nagar_CV.pdf" data-cv>CV</a>
+    <a href="mailto:Hiteshnagar.work@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/hiteshnagar" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://github.com/hiteshnagar2611" target="_blank" rel="noopener">GitHub</a>
-    <a href="mailto:Hiteshnagar.work@gmail.com">Email</a>
-    <a href="#">CV</a>
   </div>
 </footer>
 
 <script>
-  /* ── SCROLL REVEAL ───────────────────────────────── */
-  const reveals = document.querySelectorAll('.reveal');
-  const revealObs = new IntersectionObserver((entries) => {
+  /* ═══ MOBILE MENU ═══════════════════════════════════ */
+  const menuBtn = document.getElementById('menuBtn');
+  const navMenu = document.getElementById('navMenu');
+
+  menuBtn.addEventListener('click', () => {
+    const open = navMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  navMenu.querySelectorAll('a').forEach(a =>
+    a.addEventListener('click', () => {
+      navMenu.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    })
+  );
+
+  /* ═══ SCROLL PROGRESS ═══════════════════════════════ */
+  const progress = document.getElementById('progress');
+  addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    progress.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  }, { passive: true });
+
+  /* ═══ REVEAL ON SCROLL ══════════════════════════════ */
+  const revealObs = new IntersectionObserver(entries => {
     entries.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); }
     });
   }, { threshold: 0.08 });
-  reveals.forEach(el => revealObs.observe(el));
+  document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
-  /* ── TRAVEL DATA ─────────────────────────────────── */
+  /* ═══ ACTIVE NAV LINK ═══════════════════════════════ */
+  const navLinks = [...navMenu.querySelectorAll('a[href^="#"]')];
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+  const sectionObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  sections.forEach(s => sectionObs.observe(s));
+
+  /* ═══ HEADSHOT: graceful fallback ═══════════════════ */
+  const headshot = document.getElementById('headshot');
+  const frame = document.getElementById('photoFrame');
+  function headshotOK() { frame.classList.add('has-photo'); }
+  function headshotFail() {
+    const fb = headshot.dataset.fallback;
+    if (fb && headshot.src.indexOf(fb) === -1) { headshot.src = fb; return; } // try .jpg if .png missing
+    headshot.remove();
+  }
+  headshot.complete ? (headshot.naturalWidth ? headshotOK() : headshotFail())
+                    : (headshot.addEventListener('load', headshotOK),
+                       headshot.addEventListener('error', headshotFail));
+
+  /* ═══ PROJECT THUMBNAILS ═══════════════════════════ */
+  document.querySelectorAll('[data-thumb] img').forEach(img => {
+    const ok = () => img.parentElement.classList.add('has-img');
+    // accept either extension: if .jpg is missing, retry as .png (and vice versa)
+    const alts = /\.(jpe?g)$/i.test(img.src)
+      ? [img.src.replace(/\.jpe?g$/i, '.png')]
+      : [img.src.replace(/\.png$/i, '.jpg')];
+    const fail = () => alts.length ? (img.src = alts.shift()) : img.remove();
+    img.complete ? (img.naturalWidth ? ok() : fail())
+                 : (img.addEventListener('load', ok), img.addEventListener('error', fail));
+  });
+
+  /* ═══ CV LINK CHECK ═════════════════════════════════ */
+  fetch('Hitesh_Nagar_CV.pdf', { method: 'HEAD' })
+    .then(r => { if (!r.ok) throw 0; })
+    .catch(() => {
+      document.querySelectorAll('[data-cv]').forEach(el => {
+        el.setAttribute('aria-disabled', 'true');
+        el.title = 'Add your CV as Hitesh_Nagar_CV.pdf in the site root';
+        el.style.opacity = '0.55';
+        el.addEventListener('click', ev => ev.preventDefault());
+      });
+    });
+
+  /* ═══ TRAVEL DATA ═══════════════════════════════════ */
   const PLACES = [
-    { id: 'delhi',     emoji: '🏛️', name: 'New Delhi',        sub: 'Capital city' },
-    { id: 'jodhpur',   emoji: '🏰', name: 'Jodhpur',          sub: 'Blue city, Rajasthan' },
-    { id: 'udaipur',   emoji: '🏖️', name: 'Udaipur',          sub: 'City of lakes' },
-    { id: 'bundi',     emoji: '🕌', name: 'Bundi',            sub: 'Stepwells & palaces' },
-    { id: 'chittorgarh', emoji: '⚔️', name: 'Chittorgarh',   sub: 'Fort of valor' },
-    { id: 'hyderabad', emoji: '🌿', name: 'Hyderabad',        sub: 'Biryani & history' },
-    { id: 'dharmshala', emoji: '⛰️', name: 'Dharmshala',       sub: 'Hills of Himachal' },
-    { id: 'next',      emoji: '✈️', name: 'Next destination?', sub: 'Always exploring…' },
+    { id: 'delhi',       emoji: '🏛️', name: 'New Delhi',        sub: 'Capital city' },
+    { id: 'jodhpur',     emoji: '🏰', name: 'Jodhpur',          sub: 'Blue city, Rajasthan' },
+    { id: 'udaipur',     emoji: '🏖️', name: 'Udaipur',          sub: 'City of lakes' },
+    { id: 'bundi',       emoji: '🕌', name: 'Bundi',            sub: 'Stepwells & palaces' },
+    { id: 'dharmshala',  emoji: '⛰️', name: 'Dharmshala',       sub: 'Hills of Himachal' },
+    { id: 'next',        emoji: '✈️', name: 'Next destination?', sub: 'Always exploring…' }
   ];
 
-  /* photos loaded from the static photos folder: { [placeId]: [{ url, name }] } */
+  /* files from the static photos/<id>/ folder */
   const PHOTO_FILES = {
     delhi: ['Delhi1.jpg', 'Delhi2.jpg', 'IMG_20260128_220538.jpg', 'IMG_20260206_181902.jpg', 'IMG_20260221_172747.jpg', 'IMG_20260221_183707.jpg', 'IMG_20260301_171807.jpg', 'IMG_20260307_153650.jpg', 'IMG_20260307_154431.jpg', 'IMG_20260307_155119.jpg', 'IMG_20260307_155656.jpg', 'IMG_20260307_161634.jpg', 'IMG_20260307_164809.jpg', 'IMG_20260307_174928.jpg', 'IMG_20260426_185102.jpg', 'IMG_20260605_210429.jpg', 'IMG_20260807_220625_569.webp', 'IMG-20260220-WA0046.jpg', 'IMG-20260222-WA0188(1).jpg', 'IMG-20260222-WA0203.jpg', 'IMG-20260222-WA0238.jpg', 'IMG-20260222-WA0262.jpg', 'IMG-20260227-WA0059.jpg', 'IMG-20260306-WA0127.jpg', 'IMG-20260619-WA0037.jpg'],
     jodhpur: ['IMG_20250927_203654.jpg', 'IMG_20250928_164114.jpg', 'IMG_20260320_122940.jpg', 'IMG_20260320_123205.jpg', 'IMG_20260320_123321.jpg', 'IMG_20260320_124421.jpg', 'IMG_20260320_233401.jpg', 'SAVE_20250928_224721.jpg', 'SAVE_20260324_183320.jpg', 'SAVE_20260324_183532.jpg', 'SAVE_20260324_183551.jpg', 'SAVE_20260324_183632.jpg', 'SAVE_20260324_183642.jpg', 'SAVE_20260324_183712.jpg', 'SAVE_20260324_183931.jpg', 'SAVE_20260324_183949.jpg', 'SAVE_20260324_184022.jpg'],
     udaipur: ['IMG_20250727_193530.jpg', 'IMG_20250802_200853.jpg', 'IMG_20250816_175920.jpg', 'IMG_20250823_133408.jpg', 'IMG_20250824_175725.jpg', 'IMG_20251206_162827.jpg', 'IMG_20251206_173520.jpg', 'IMG_20251213_173746.jpg', 'IMG_20251213_181431.jpg', 'IMG_20251213_181536.jpg', 'IMG_20251221_065231.jpg', 'IMG_20251221_070250.jpg', 'IMG_20251221_163259.jpg', 'IMG_20251221_163710.jpg', 'IMG_20251221_220336.jpg', 'IMG_20260104_202041.jpg', 'IMG_20260104_205354.jpg', 'IMG_20260111_210001_046.webp', 'IMG_20260214_140055.jpg', 'IMG_20260214_181352.jpg', 'IMG-20260102-WA0063.jpg', 'SAVE_20250907_122436.jpg', 'SAVE_20251221_243148.jpg', 'SAVE_20260111_161539.jpg'],
     bundi: ['IMG_20251225_104806.jpg', 'IMG_20251225_110324.jpg', 'IMG_20251225_115653.jpg', 'IMG_20251227_151619.jpg', 'IMG_20251227_152807.jpg', 'IMG_20251227_152909.jpg', 'IMG_20251227_154008.jpg', 'IMG_20251227_154419.jpg', 'IMG_20251227_154733.jpg', 'IMG_20251227_154848.jpg', 'IMG_20251227_155333.jpg', 'IMG_20251227_155606.jpg', 'IMG_20251227_155826.jpg', 'IMG_20251227_165802.jpg', 'IMG_20251227_170954.jpg', 'IMG_20251227_180647.jpg', 'IMG_20251227_181157_283.webp'],
-    chittorgarh: [],
-    hyderabad: ['hyderabad-1.jpg'],
-    dharmshala: [],
+    dharmshala: ['IMG_20261025_125648.jpg', 'IMG_20261026_181047.jpg', 'IMG_20261027_092516.jpg', 'IMG_20261027_150522.jpg', 'IMG_20261027_161913.jpg', 'IMG_20261027_172903.jpg', 'IMG_20261027_180628.jpg', 'IMG_20261027_181935.jpg', 'IMG_20261028_093759.jpg', 'IMG_20261028_161846.jpg', 'IMG_20261028_173236.jpg', 'IMG_20261030_222159_324.webp', 'IMG_20261031_165531.jpg', 'IMG_20261101_084954_874.webp', 'IMG_20261101_085113_605.webp', 'IMG_20261101_162822.jpg', 'IMG_20261101_164432.jpg', 'IMG_20261101_180644.jpg', 'IMG_20261102_204504.jpg', 'IMG_20261102_210629.jpg', 'IMG_20261103_092813.jpg', 'IMG_20261103_094630.jpg', 'IMG_20261103_100325.jpg', 'IMG_20261103_104356.jpg', 'IMG_20261103_155316.jpg', 'IMG_20261103_155616.jpg', 'IMG_20261103_163606.jpg', 'IMG_20261103_165550.jpg'],
     next: []
   };
 
   const photoStore = {};
   PLACES.forEach(p => {
-    const files = PHOTO_FILES[p.id] || [];
-    photoStore[p.id] = files.map(name => ({
-      url: `photos/${p.id}/${name}`,
+    photoStore[p.id] = (PHOTO_FILES[p.id] || []).map(name => ({
+      url: 'photos/' + p.id + '/' + name,
       name: name.replace(/[-_]/g, ' ')
     }));
   });
 
-  /* ── BUILD CARDS ─────────────────────────────────── */
+  /* ═══ TRAVEL CARDS ══════════════════════════════════ */
+  const grid = document.getElementById('travelGrid');
+
   function buildCards() {
-    const grid = document.getElementById('travelGrid');
     grid.innerHTML = '';
     PLACES.forEach(place => {
       const photos = photoStore[place.id];
-      const card = document.createElement('div');
+      const card = document.createElement('button');
       card.className = 'travel-card';
-      card.setAttribute('role', 'button');
-      card.setAttribute('tabindex', '0');
-      card.setAttribute('aria-label', `Open photos of ${place.name}`);
+      card.setAttribute('aria-label', 'Open photos of ' + place.name);
 
-      const thumb = photos.length > 0
-        ? `<img src="${photos[0].url}" alt="${place.name}" />`
-        : `<span class="thumb-placeholder">${place.emoji}</span>`;
+      card.innerHTML =
+        '<div class="travel-thumb">' +
+          (photos.length
+            ? '<img src="' + photos[0].url + '" alt="' + place.name + '" loading="lazy" />'
+            : '<span class="thumb-placeholder">' + place.emoji + '</span>') +
+          (photos.length ? '<span class="photo-count">' + photos.length + ' photo' + (photos.length !== 1 ? 's' : '') + '</span>' : '') +
+        '</div>' +
+        '<div class="travel-info">' +
+          '<div class="travel-place">' + place.emoji + ' ' + place.name + '</div>' +
+          '<div class="travel-sub">' + place.sub + '</div>' +
+        '</div>';
 
-      const countBadge = photos.length > 0
-        ? `<span class="photo-count">${photos.length} photo${photos.length !== 1 ? 's' : ''}</span>`
-        : '';
-
-      const addHintIcon = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>`;
-
-      card.innerHTML = `
-        <div class="travel-card-thumb">
-          ${thumb}
-          ${countBadge}
-          <div class="add-hint">${addHintIcon} View photos</div>
-        </div>
-        <div class="travel-card-info">
-          <div class="travel-place">${place.name}</div>
-          <div class="travel-state">${place.sub}</div>
-        </div>`;
-
-      card.addEventListener('click', () => openModal(place.id));
-      card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') openModal(place.id); });
+      card.addEventListener('click', () => openGallery(place.id));
       grid.appendChild(card);
     });
   }
-
   buildCards();
 
-  /* ── MODAL STATE ─────────────────────────────────── */
-  let currentPlaceId = null;
-  let viewerImages = [];
-  let viewerIndex = 0;
+  /* ═══ GALLERY ═══════════════════════════════════════ */
+  let currentId = null, viewImages = [], viewIndex = 0;
 
-  function openModal(placeId) {
-    currentPlaceId = placeId;
-    const place = PLACES.find(p => p.id === placeId);
+  function openGallery(id) {
+    currentId = id;
+    const place = PLACES.find(p => p.id === id);
     document.getElementById('lbEmoji').textContent = place.emoji;
     document.getElementById('lbName').textContent = place.name;
     document.getElementById('lbSub').textContent = place.sub;
     renderGallery();
     document.getElementById('lbOverlay').classList.add('open');
     document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
   }
 
-  function closeModal() {
+  function closeGallery() {
     document.getElementById('lbOverlay').classList.remove('open');
     document.body.style.overflow = '';
     buildCards();
   }
 
-  document.getElementById('lbClose').addEventListener('click', closeModal);
-  document.getElementById('lbOverlay').addEventListener('click', e => {
-    if (e.target === document.getElementById('lbOverlay')) closeModal();
-  });
-
-  /* ── RENDER GALLERY ──────────────────────────────── */
   function renderGallery() {
-    const gallery = document.getElementById('lbGallery');
-    const photos = photoStore[currentPlaceId];
-
-    gallery.innerHTML = '';
-
-    if (photos.length === 0) {
-      const empty = document.createElement('div');
-      empty.className = 'lb-gallery-empty';
-      empty.textContent = 'No photos were found. Add images to the corresponding photos/' + currentPlaceId + '/ folder and refresh the page.';
-      gallery.appendChild(empty);
+    const el = document.getElementById('lbGallery');
+    const photos = photoStore[currentId];
+    el.innerHTML = '';
+    if (!photos.length) {
+      el.innerHTML = '<p class="lb-empty">No photos yet — add images to <b>photos/' + currentId + '/</b> and list them in the PHOTO_FILES array.</p>';
       return;
     }
-
     photos.forEach((photo, idx) => {
       const wrap = document.createElement('div');
-      wrap.className = 'lb-img-wrap';
-
-      const img = document.createElement('img');
-      img.src = photo.url;
-      img.alt = photo.name || 'Travel photo';
-      img.addEventListener('click', () => openViewer(idx));
-
-      const del = document.createElement('button');
-      del.className = 'lb-img-del';
-      del.innerHTML = '✕';
-      del.setAttribute('aria-label', 'Remove photo');
-      del.addEventListener('click', e => {
-        e.stopPropagation();
-        photoStore[currentPlaceId].splice(idx, 1);
-        renderGallery();
-      });
-
-      wrap.appendChild(img);
-      wrap.appendChild(del);
-      gallery.appendChild(wrap);
+      wrap.className = 'lb-img';
+      wrap.innerHTML = '<img src="' + photo.url + '" alt="' + photo.name + '" loading="lazy" />';
+      wrap.addEventListener('click', () => openViewer(idx));
+      el.appendChild(wrap);
     });
   }
 
-  /* ── FILE UPLOAD REMOVED ─────────────────────────── */
-  /* Photo viewing now loads static files from `photos/<placeId>/`. */
+  document.getElementById('lbClose').addEventListener('click', closeGallery);
+  document.getElementById('lbOverlay').addEventListener('click', e => {
+    if (e.target.id === 'lbOverlay') closeGallery();
+  });
 
-  /* ── FULL-SIZE VIEWER ────────────────────────────── */
+  /* ═══ FULL-SCREEN VIEWER ════════════════════════════ */
   function openViewer(idx) {
-    viewerImages = photoStore[currentPlaceId];
-    viewerIndex = idx;
+    viewImages = photoStore[currentId];
+    viewIndex = idx;
     updateViewer();
-    document.getElementById('lbViewer').classList.add('open');
+    document.getElementById('viewer').classList.add('open');
   }
-
   function updateViewer() {
-    document.getElementById('lbViewerImg').src = viewerImages[viewerIndex].url;
-    document.getElementById('lbCounter').textContent = `${viewerIndex + 1} / ${viewerImages.length}`;
+    document.getElementById('viewerImg').src = viewImages[viewIndex].url;
+    document.getElementById('viewerCount').textContent = (viewIndex + 1) + ' / ' + viewImages.length;
   }
-
-  document.getElementById('lbViewerClose').addEventListener('click', () => {
-    document.getElementById('lbViewer').classList.remove('open');
-  });
-
-  document.getElementById('lbPrev').addEventListener('click', () => {
-    viewerIndex = (viewerIndex - 1 + viewerImages.length) % viewerImages.length;
+  function stepViewer(d) {
+    viewIndex = (viewIndex + d + viewImages.length) % viewImages.length;
     updateViewer();
+  }
+  const closeViewer = () => document.getElementById('viewer').classList.remove('open');
+
+  document.getElementById('viewerClose').addEventListener('click', closeViewer);
+  document.getElementById('viewerPrev').addEventListener('click', () => stepViewer(-1));
+  document.getElementById('viewerNext').addEventListener('click', () => stepViewer(1));
+  document.getElementById('viewer').addEventListener('click', e => {
+    if (e.target.id === 'viewer') closeViewer();
   });
 
-  document.getElementById('lbNext').addEventListener('click', () => {
-    viewerIndex = (viewerIndex + 1) % viewerImages.length;
-    updateViewer();
-  });
-
-  document.addEventListener('keydown', e => {
-    if (document.getElementById('lbViewer').classList.contains('open')) {
-      if (e.key === 'ArrowLeft') { viewerIndex = (viewerIndex - 1 + viewerImages.length) % viewerImages.length; updateViewer(); }
-      if (e.key === 'ArrowRight') { viewerIndex = (viewerIndex + 1) % viewerImages.length; updateViewer(); }
-      if (e.key === 'Escape') document.getElementById('lbViewer').classList.remove('open');
-    } else if (document.getElementById('lbOverlay').classList.contains('open')) {
-      if (e.key === 'Escape') closeModal();
+  addEventListener('keydown', e => {
+    const viewerOpen = document.getElementById('viewer').classList.contains('open');
+    const galleryOpen = document.getElementById('lbOverlay').classList.contains('open');
+    if (viewerOpen) {
+      if (e.key === 'ArrowLeft') stepViewer(-1);
+      if (e.key === 'ArrowRight') stepViewer(1);
+      if (e.key === 'Escape') closeViewer();
+    } else if (galleryOpen && e.key === 'Escape') {
+      closeGallery();
     }
   });
+
+  /* ═══ MISC ══════════════════════════════════════════ */
+  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
 </body>
